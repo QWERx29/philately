@@ -46,9 +46,18 @@ public/              图片、favicon 等原样拷贝的静态资源
 
 站点发布在 GitHub Pages 项目页：<https://qwerx29.github.io/philately/>。
 
-`astro.config.mjs` 里 `site` 是 `https://qwerx29.github.io`，`base` 是 `/philately/`。推到 `main` 之后 `.github/workflows/deploy.yml` 自动 `pnpm build` 并把 `dist/` 发到 Pages，不用手动传产物。
+部署位置由两个环境变量决定，不设时按 GitHub Pages 项目页处理：
 
-要换到根域名（`https://qwerx29.github.io/`）或自有域名，把 `base` 改成 `'/'` 即可；正文里的绝对图片地址由 `src/plugins/rehype-base.mjs` 在构建时补前缀，不需要改文章。
+| 变量 | 默认值 | 用途 |
+| --- | --- | --- |
+| `BASE_PATH` | `/philately/` | 站点子路径，根域名托管时设为 `/` |
+| `SITE_URL` | `https://qwerx29.github.io` | canonical、OG 图、RSS 里的绝对地址 |
+
+**GitHub Pages**：推到 `main` 之后 `.github/workflows/deploy.yml` 自动 `pnpm build` 并把 `dist/` 发到 Pages，不需要设置变量。
+
+**Cloudflare Pages**（或其他根域名托管）：构建命令 `pnpm build`，输出目录 `dist`，环境变量加 `BASE_PATH=/` 和 `SITE_URL=https://<你的域名>`。
+
+正文里的绝对图片地址由 `src/plugins/rehype-base.mjs` 在构建时按 `BASE_PATH` 补前缀，文章不用改。
 
 ## 许可
 

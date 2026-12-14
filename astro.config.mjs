@@ -2,13 +2,15 @@
 import { defineConfig } from 'astro/config';
 import { rehypeBase } from './src/plugins/rehype-base.mjs';
 
-// 站点根地址与子路径。
-// 部署在 https://qwerx29.github.io/philately/ 这样的项目页时，base 必须是 '/philately'；
-// 换成独立域名或用户页（根路径）时把 base 改成 '/'。
-const base = '/philately/';
+// 部署位置由环境变量决定，同一份源码可以发到不同托管：
+//   GitHub Pages 项目页  https://qwerx29.github.io/philately/  → BASE_PATH=/philately/
+//   Cloudflare Pages 等根域名托管                              → BASE_PATH=/
+// 不设变量时按 GitHub Pages 项目页处理，Actions 工作流不需要额外配置。
+const base = process.env.BASE_PATH || '/philately/';
+const site = process.env.SITE_URL || 'https://qwerx29.github.io';
 
 export default defineConfig({
-  site: 'https://qwerx29.github.io',
+  site,
   base,
   trailingSlash: 'ignore',
   build: {
