@@ -1,0 +1,179 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import { KIND_META, KIND_ORDER, type StatusReport } from '../../lib/office-status';
+import { allReports } from '../../lib/reports';
+
+const base = import.meta.env.BASE_URL;
+
+export function getStaticPaths() {
+  // getStaticPaths 会被单独打包，依赖得在函数里取
+  return allReports().then((reports) => reports.map((report) => ({
+    params: { date: report.date.replace(/-/g, '') },
+    props: { report },
+  })));
+}
+
+const reports = await allReports();
+const { report } = Astro.props as { report: StatusReport };
+
+const index = reports.findIndex((item) => item.date === report.date);
+const newer = index > 0 ? reports[index - 1] : undefined;
+const older = index >= 0 && index < reports.length - 1 ? reports[index + 1] : undefined;
+
+const kinds = KIND_ORDER.filter((kind) => report.counts[kind] > 0);
+const summaryText = kinds.map((kind) => `${KIND_META[kind].label} ${report.counts[kind]}`).join('、');
+const fileName = `${report.id}.md`;
+const rawUrl = `https://github.com/QWERx29/philately/blob/main/src/content/office-status/${fileName}`;
+
+const columns: Record<string, string[]> = {
+  added: ['网点', '地区', '状态', '备注'],
+  changed: ['网点', '地区', '原状态', '新状态', '备注'],
+  renamed: ['原名称', '现名称', '地区', '备注'],
+  removed: ['网点', '地区', '备注'],
+  other: ['网点', '地区', '说明'],
+};
+
+const cells = (kind: string, change: (typeof report.changes)[number]): string[] => {
+  switch (kind) {
+    case 'changed':
+      return [change.name, change.region, change.from ?? '—', change.to ?? '—', change.note ?? ''];
+    case 'renamed':
+      return [change.formerName ?? '—', change.name, change.region, change.note ?? ''];
+    case 'added':
+      return [change.name, change.region, change.to ?? '营业', change.note ?? ''];
+    case 'removed':
+      return [change.name, change.region, change.note ?? ''];
+    default:
+      return [change.name, change.region, change.note ?? change.to ?? ''];
+  }
+};
+---
+
+<Base
+  title={`${report.date} 邮局状态变更`}
+  description={`${report.date} 的邮局状态对比报告：${summaryText || '本轮没有变化'}。`}
+>
+  <PageHero
+    kicker={`Report · ${fileName}`}
+    title={`${report.date} 的变化`}
+    lede={
+      report.total > 0
+        ? `这一轮共 ${report.total} 条变化：${summaryText}。表格里是每个网点的原状态和新状态，按类别分组。`
+        : '这一轮比对下来，参考库没有变化。'
+    }
+    mark="SYNC"
+  >
+    <span slot="meta">同步 {report.generated ?? report.date}</span>
+    {report.base && <span slot="meta">对比基准 {report.base}</span>}
+    {report.source && <span slot="meta">{report.source}</span>}
+    <a class="link-more" href={rawUrl} target="_blank" rel="noopener" style="margin-left:auto">在 GitHub 上看原文 ↗</a>
+  </PageHero>
+
+  <div class="container">
+    {report.sample && (
+      <div class="notice notice--warn" style="margin-bottom: 22px">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <path d="M12 9v4M12 17h.01"></path>
+          <path d="M10.3 3.9 2.6 17a1.8 1.8 0 0 0 1.6 2.7h15.6A1.8 1.8 0 0 0 21.4 17L13.7 3.9a1.8 1.8 0 0 0-3.4 0Z"></path>
+        </svg>
+        <div>
+          <strong>这是示例报告。</strong>
+          用来演示版式，网点与变化都是抽样数据。删掉
+          <span class="mono">src/content/office-status/{fileName}</span> 就不会再出现在列表里。
+        </div>
+      </div>
+    )}
+
+    <section class="stat-grid">
+      {kinds.map((kind) => (
+        <div class={`stat ${kind === 'removed' ? 'stat--accent' : ''}`}>
+          <span class="stat__value">{report.counts[kind]}</span>
+          <span class="stat__label">{KIND_META[kind].label}</span>
+          <span class="stat__hint">{KIND_META[kind].desc}</span>
+        </div>
+      ))}
+    </section>
+
+    {report.total === 0 ? (
+      <section class="section">
+        <div class="panel" style="padding: 36px 28px; text-align: center">
+          <h2 style="margin-bottom: 8px">本轮没有变化</h2>
+          <p class="muted" style="margin: 0">参考库与上一份快照一致，没有新增、暂停、更名或撤销。</p>
+        </div>
+      </section>
+    ) : (
+      kinds.map((kind) => {
+        const list = report.changes.filter((change) => change.kind === kind);
+        const head = columns[kind] ?? columns.other;
+        return (
+          <section class="section">
+            <div class="section-head">
+              <div>
+                <span class="eyebrow">{KIND_META[kind].label}</span>
+                <h2>{KIND_META[kind].label} {list.length} 个</h2>
+                <p>{KIND_META[kind].desc}</p>
+              </div>
+            </div>
+            <div class="panel panel--flush">
+              <div class="table-wrap table-wrap--flat">
+                <table class="board">
+                  <thead>
+                    <tr>
+                      {head.map((label) => (
+                        <th scope="col">{label}</th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {list.map((change) => (
+                      <tr>
+                        {cells(kind, change).map((cell, index) => (
+                          <td class={index === 0 ? '' : index === head.length - 1 ? 'cell-sub' : ''}>
+                            {index === 0 ? (
+                              <div class="cell-name">
+                                <span class="dot" aria-hidden="true"></span>
+                                {cell}
+                              </div>
+                            ) : (
+                              cell || '—'
+                            )}
+                          </td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+        );
+      })
+    )}
+
+    <nav class="post-nav" style="margin-top: 36px">
+      {older ? (
+        <a class="post-nav__link" href={`${base}offices/${older.date.replace(/-/g, '')}`}>
+          <span class="eyebrow">上一份</span>
+          <strong>{older.date}</strong>
+          <span class="small muted">{older.total} 条变化</span>
+        </a>
+      ) : (
+        <span></span>
+      )}
+      {newer ? (
+        <a class="post-nav__link post-nav__link--next" href={`${base}offices/${newer.date.replace(/-/g, '')}`}>
+          <span class="eyebrow">下一份</span>
+          <strong>{newer.date}</strong>
+          <span class="small muted">{newer.total} 条变化</span>
+        </a>
+      ) : (
+        <span></span>
+      )}
+    </nav>
+
+    <p class="small muted" style="margin: 26px 0 40px">
+      回到 <a href={`${base}offices`}>变更记录</a>，或看 <a href={`${base}offices/snapshot`}>当前快照</a>。
+    </p>
+  </div>
+</Base>

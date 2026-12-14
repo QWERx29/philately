@@ -1,0 +1,18 @@
+---
+import { statusMeta } from '../lib/offices';
+
+interface Props {
+  status: string;
+  /** 只显示文字，不带圆点 */
+  plain?: boolean;
+  title?: string;
+}
+
+const { status, plain = false, title } = Astro.props;
+const meta = statusMeta(status);
+---
+
+<span class={`chip chip--${meta.tone}`} title={title ?? meta.desc}>
+  {!plain && <i class="chip__dot" aria-hidden="true"></i>}
+  {meta.label}
+</span>

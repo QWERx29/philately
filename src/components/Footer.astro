@@ -1,0 +1,68 @@
+---
+import { site } from '../lib/site';
+
+const base = import.meta.env.BASE_URL;
+const year = new Date().getFullYear();
+const columns = [
+  {
+    title: '浏览',
+    links: [
+      { href: '/archives', label: '邮票目录' },
+      { href: '/gallery', label: '邮戳图鉴' },
+      { href: '/tags', label: '标签' },
+      { href: '/search', label: '全站搜索' },
+    ],
+  },
+  {
+    title: '工具',
+    links: [
+      { href: '/offices', label: '邮局状态' },
+      { href: '/offices/upload', label: '上传报告' },
+      { href: '/postmark', label: 'Postmark 应用' },
+      { href: '/studio', label: '写作台' },
+      { href: '/rss.xml', label: 'RSS 订阅' },
+    ],
+  },
+];
+---
+
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div class="footer-brand">
+      <a class="brand" href={`${base}`} style="padding-block: 0 12px">
+        <span class="brand__mark" aria-hidden="true">Φ</span>
+        <span class="brand__text">
+          <span class="brand__title">Φάντασος Philately</span>
+          <span class="brand__sub">Stamp Archive · Est. 2024</span>
+        </span>
+      </a>
+      <p>
+        邮票记录来自发行公告与个人整理，邮局状态来自公开参考库和实地核对，
+        以当地网点公告为准，仅供参考。
+      </p>
+      <div class="row" style="gap: 8px; margin-top: 6px">
+        <a class="chip" href={site.socials.github} target="_blank" rel="noopener">GitHub</a>
+        <a class="chip" href={site.postmark.repo} target="_blank" rel="noopener">Postmark {site.postmark.version}</a>
+        <span class="chip chip--muted">Astro 静态站</span>
+      </div>
+    </div>
+
+    {columns.map((col) => (
+      <div>
+        <h3>{col.title}</h3>
+        <ul>
+          {col.links.map((link) => (
+            <li>
+              <a href={`${base}${link.href.replace(/^\//, '')}`}>{link.label}</a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))}
+  </div>
+
+  <div class="container footer-meta">
+    <span>© {year} {site.author} · 内容采用 CC BY-NC-SA 4.0 共享</span>
+    <span class="mono">Last built {new Date().toISOString().slice(0, 10)}</span>
+  </div>
+</footer>

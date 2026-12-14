@@ -1,0 +1,18 @@
+# dependencies
+node_modules/
+
+# astro build output
+dist/
+.astro/
+
+# logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 注意：public/ 是 Astro 的源码目录（图片、favicon），需要提交，勿忽略。
+
+# 本地截图
+.shots/

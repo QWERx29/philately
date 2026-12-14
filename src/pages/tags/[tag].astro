@@ -1,0 +1,36 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import StampCard from '../../components/StampCard.astro';
+import { publishedPosts } from '../../lib/post';
+
+export async function getStaticPaths() {
+  const posts = await publishedPosts();
+  const map = new Map<string, typeof posts>();
+  for (const post of posts) {
+    for (const tag of post.data.tags ?? []) {
+      if (!map.has(tag)) map.set(tag, []);
+      map.get(tag)!.push(post);
+    }
+  }
+  return [...map.entries()].map(([tag, list]) => ({ params: { tag }, props: { tag, list } }));
+}
+
+const { tag, list } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+
+<Base title={`标签 · ${tag}`} description={`${tag} 标签下的全部邮票记录，共 ${list.length} 篇。`}>
+  <PageHero kicker="Tag" title={tag} lede={`${tag} 标签下的全部记录，按发行日期倒序。`} mark="TAG">
+    <span slot="meta">{list.length} 篇</span>
+    <span slot="meta"><a href={`${base}tags`}>全部标签</a></span>
+  </PageHero>
+
+  <div class="container">
+    <div class="stamp-grid">
+      {list.map((post) => (
+        <StampCard post={post} />
+      ))}
+    </div>
+  </div>
+</Base>

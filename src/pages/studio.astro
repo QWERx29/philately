@@ -1,0 +1,227 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import { site } from '../lib/site';
+---
+
+<Base
+  title="写作台"
+  description="在浏览器里撰写邮票条目：Markdown 实时预览、本地草稿、导出 .md，或用 GitHub API 直接提交到仓库。"
+>
+  <PageHero
+    kicker="Studio · 写作台"
+    title="写文章并发布"
+    lede="左边写 Markdown，右边实时预览。草稿存在本机浏览器，写完可以下载 .md 放进仓库，也可以填一次仓库信息用 GitHub API 提交。"
+    mark="DRAFT"
+  >
+    <span slot="meta">Markdown · 实时预览</span>
+    <span slot="meta">草稿存于 localStorage</span>
+    <span slot="meta">发布目标 {site.socials.github.replace('https://github.com/', '')}</span>
+  </PageHero>
+
+  <div class="container">
+    <div class="notice" style="margin-bottom: 18px">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="9"></circle>
+        <path d="M12 8h.01M11 12h1v4h1"></path>
+      </svg>
+      <div>
+        <strong>发布就是往仓库里写一个 .md 文件。</strong>
+        本站是纯静态站，文章在构建时从
+        <span class="mono">src/content/posts/</span> 读取。写作台不会替你部署：导出的文件提交后，
+        还需要仓库的构建流程重新跑一次（GitHub Actions 或本地 <span class="mono">npm run build</span>）。
+        通过 API 提交成功后，页面上的链接会在重建后才出现。
+      </div>
+    </div>
+
+    <div class="studio">
+      <aside class="studio__side">
+        <div class="panel" style="padding: 12px">
+          <div class="tabs" role="tablist" style="width: 100%">
+            <button class="tab" type="button" role="tab" data-tab="published" aria-selected="true" style="flex:1">已发布</button>
+            <button class="tab" type="button" role="tab" data-tab="drafts" aria-selected="false" style="flex:1">
+              草稿 <span class="mono" id="draft-count">0</span>
+            </button>
+          </div>
+          <input class="input input--search" id="studio-filter" type="search" placeholder="筛选标题…" style="margin-top: 10px" />
+        </div>
+        <div class="studio__list" id="studio-list">
+          <div class="empty" style="padding: 28px 16px">载入中…</div>
+        </div>
+        <button class="btn btn--ghost btn--block" type="button" data-new>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M12 5v14M5 12h14"></path>
+          </svg>
+          新建文章
+        </button>
+        <div class="panel" style="padding: 12px; font-size: 0.76rem; color: var(--ink-3); line-height: 1.7">
+          草稿只存在这台设备的浏览器里。清缓存、换浏览器都会丢，重要内容先导出。
+        </div>
+      </aside>
+
+      <div class="studio__main">
+        <div class="studio__bar">
+          <button class="btn btn--primary btn--sm" type="button" data-publish>发布 / 导出</button>
+          <button class="btn btn--ghost btn--sm" type="button" data-save>保存草稿</button>
+          <button class="btn btn--ghost btn--sm" type="button" data-template>插入模板</button>
+          <span class="spacer"></span>
+          <span class="status-line" id="studio-status">
+            <span data-count>0 字</span>
+            <span data-saved>未保存</span>
+          </span>
+        </div>
+
+        <div class="panel">
+          <div class="form-grid">
+            <div class="field span-2">
+              <label class="field__label" for="f-title">标题 <span class="req">*</span></label>
+              <input class="input" id="f-title" placeholder="【中国邮政】2026-01 ×××" maxlength="120" />
+            </div>
+            <div class="field">
+              <label class="field__label" for="f-slug">文件名 / 链接 <span class="req">*</span></label>
+              <input class="input mono" id="f-slug" placeholder="CN-2026-01" />
+              <span class="field__hint">只能含字母、数字、短横线与下划线，存为 <span class="mono">src/content/posts/&lt;slug&gt;.md</span></span>
+            </div>
+            <div class="field">
+              <label class="field__label" for="f-date">发行日期 <span class="req">*</span></label>
+              <input class="input" id="f-date" type="date" />
+            </div>
+            <div class="field">
+              <label class="field__label" for="f-cover">封面图路径</label>
+              <input class="input mono" id="f-cover" placeholder="/images/xxx.png" />
+            </div>
+            <div class="field">
+              <label class="field__label" for="f-tags-input">标签</label>
+              <div class="tag-input" id="f-tags">
+                <input id="f-tags-input" placeholder="输入后回车，如 中国邮政" aria-label="添加标签" />
+              </div>
+            </div>
+            <div class="field span-2">
+              <label class="field__label" for="f-abstracts">摘要</label>
+              <textarea class="textarea" id="f-abstracts" rows="2" maxlength="200" placeholder="一两句话说明这枚票的背景，会用于列表与搜索结果。"></textarea>
+            </div>
+          </div>
+        </div>
+
+        <div class="editor-wrap">
+          <div class="editor-pane">
+            <div class="editor-pane__head">
+              <span>Markdown</span>
+              <span class="row" style="gap: 6px">
+                <button class="btn btn--quiet btn--sm" type="button" data-insert="table">表格</button>
+                <button class="btn btn--quiet btn--sm" type="button" data-insert="image">图片</button>
+              </span>
+            </div>
+            <textarea
+              class="editor-textarea"
+              id="f-body"
+              spellcheck="false"
+              placeholder="正文从这里开始。支持标题、列表、表格、引用、代码块与图片。"
+            ></textarea>
+          </div>
+          <div class="editor-pane">
+            <div class="editor-pane__head">
+              <span>预览</span>
+              <span class="mono" data-reading>—</span>
+            </div>
+            <div class="editor-preview">
+              <div class="prose" id="preview">
+                <p class="muted">预览会出现在这里。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="status-line" id="studio-hint">
+          <span>Ctrl / ⌘ + S 保存草稿</span>
+          <span>文件名与标题都会写进 frontmatter</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 发布弹窗 -->
+  <div class="modal" id="publish-modal" role="dialog" aria-modal="true" aria-labelledby="publish-title" hidden>
+    <div class="modal__panel" style="width: min(680px, 100%)">
+      <div class="modal__head">
+        <h2 id="publish-title">发布</h2>
+        <button class="icon-btn" type="button" data-publish-close aria-label="关闭">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6 6 18"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="modal__body">
+        <div class="tabs" role="tablist" style="margin-bottom: 16px">
+          <button class="tab" type="button" role="tab" data-publish-tab="file" aria-selected="true">导出文件</button>
+          <button class="tab" type="button" role="tab" data-publish-tab="api" aria-selected="false">GitHub API</button>
+        </div>
+
+        <div data-publish-panel="file">
+          <p class="small muted" style="margin-top: 0">
+            下载生成的 Markdown，放进仓库的 <span class="mono">src/content/posts/</span>，提交后重建即可。
+          </p>
+          <div class="panel" style="background: var(--surface-2)">
+            <div class="spec-list" style="border-top: 0">
+              <div><dt>目标路径</dt><dd class="mono" data-target-path>—</dd></div>
+              <div><dt>文件名</dt><dd class="mono" data-target-file>—</dd></div>
+              <div><dt>大小</dt><dd class="mono" data-target-size>—</dd></div>
+            </div>
+          </div>
+          <div class="row" style="margin-top: 14px">
+            <button class="btn btn--primary btn--sm" type="button" data-download>下载 .md</button>
+            <button class="btn btn--ghost btn--sm" type="button" data-copy-md>复制全文</button>
+            <button class="btn btn--quiet btn--sm" type="button" data-copy-path>复制路径</button>
+          </div>
+        </div>
+
+        <div data-publish-panel="api" hidden>
+          <p class="small muted" style="margin-top: 0">
+            直接调用 GitHub Contents API 写入仓库。需要一枚有 <span class="mono">contents:write</span>
+            权限的 token。token 只保存在本机浏览器，页面不会发给除 api.github.com 以外的任何地址。
+          </p>
+          <div class="form-grid">
+            <div class="field">
+              <label class="field__label" for="gh-owner">仓库所有者</label>
+              <input class="input mono" id="gh-owner" value="QWERx29" />
+            </div>
+            <div class="field">
+              <label class="field__label" for="gh-repo">仓库名</label>
+              <input class="input mono" id="gh-repo" value="philately" />
+            </div>
+            <div class="field">
+              <label class="field__label" for="gh-branch">分支</label>
+              <input class="input mono" id="gh-branch" value="main" />
+            </div>
+            <div class="field">
+              <label class="field__label" for="gh-path">路径</label>
+              <input class="input mono" id="gh-path" readonly />
+            </div>
+            <div class="field span-2">
+              <label class="field__label" for="gh-token">Personal access token</label>
+              <input class="input mono" id="gh-token" type="password" placeholder="github_pat_… 或 ghp_…" autocomplete="off" />
+              <span class="field__hint">细粒度 token 选 Contents: Read and write 即可。用完可以在 GitHub 上撤销。</span>
+            </div>
+            <div class="field span-2">
+              <label class="field__label" for="gh-message">提交信息</label>
+              <input class="input" id="gh-message" placeholder="post: 新增文章" />
+            </div>
+          </div>
+          <div class="row" style="margin-top: 14px">
+            <label class="check"><input type="checkbox" id="gh-remember" /> 在这台设备记住 token</label>
+            <span class="spacer"></span>
+            <button class="btn btn--primary btn--sm" type="button" data-submit-api>提交到仓库</button>
+          </div>
+          <div class="status-line" id="api-status" style="margin-top: 12px"></div>
+        </div>
+      </div>
+      <div class="modal__foot">
+        <button class="btn btn--ghost btn--sm" type="button" data-publish-close>关闭</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    import '../scripts/studio';
+  </script>
+</Base>

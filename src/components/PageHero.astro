@@ -1,0 +1,23 @@
+---
+interface Props {
+  kicker: string;
+  title: string;
+  lede?: string;
+  /** 背景水印文字，建议 2–6 个字符 */
+  mark?: string;
+}
+
+const { kicker, title, lede, mark = '' } = Astro.props;
+---
+
+<section class="page-hero" data-mark={mark}>
+  <div class="container">
+    <span class="eyebrow">{kicker}</span>
+    <h1>{title}</h1>
+    {lede && <p>{lede}</p>}
+    <div class="page-hero__meta">
+      <slot name="meta" />
+    </div>
+    <slot />
+  </div>
+</section>

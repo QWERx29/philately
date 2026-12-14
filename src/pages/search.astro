@@ -1,0 +1,43 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+---
+
+<Base title="搜索" description="在邮票档案、邮局状态与页面之间搜索。">
+  <PageHero
+    kicker="Search · 站内搜索"
+    title="找一条记录"
+    lede="输入志号、邮局名、地名或正文里的关键词。结果按文章、邮局、页面分组。回车直接打开第一条。"
+    mark="FIND"
+  >
+    <span slot="meta">Ctrl / ⌘ + K 随时呼出</span>
+    <span slot="meta">索引在构建时生成</span>
+  </PageHero>
+
+  <div class="container container--narrow">
+    <div class="toolbar">
+      <input
+        class="input input--search"
+        id="search-input"
+        type="search"
+        placeholder="例如：2025-24、中国邮政、暂停营业、首日封…"
+        aria-label="搜索站内内容"
+        autofocus
+      />
+    </div>
+
+    <div class="filter-chips" style="margin: 12px 0 18px" data-kind-chips>
+      <button class="filter-chip" type="button" data-kind="*" aria-pressed="true">全部</button>
+      <button class="filter-chip" type="button" data-kind="post" aria-pressed="false">文章</button>
+      <button class="filter-chip" type="button" data-kind="office" aria-pressed="false">邮局</button>
+      <button class="filter-chip" type="button" data-kind="page" aria-pressed="false">页面</button>
+    </div>
+
+    <div class="status-line" id="search-status" aria-live="polite">载入索引…</div>
+    <div id="search-results" style="margin-top: 18px"></div>
+  </div>
+
+  <script>
+    import '../scripts/search-page';
+  </script>
+</Base>

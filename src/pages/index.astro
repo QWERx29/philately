@@ -1,0 +1,265 @@
+---
+import Base from '../layouts/Base.astro';
+import StampCard from '../components/StampCard.astro';
+import { site } from '../lib/site';
+import { excerpt, fmtDate, publishedPosts } from '../lib/post';
+import { summarize, type OfficeData } from '../lib/offices';
+import { KIND_META, KIND_ORDER } from '../lib/office-status';
+import { allReports, changeLine } from '../lib/reports';
+import officeFile from '../data/offices.json';
+
+const posts = await publishedPosts();
+const latest = posts.slice(0, 3);
+const officeData = officeFile as OfficeData;
+const offices = summarize(officeData.offices);
+const reports = await allReports();
+const latestReport = reports[0];
+const reportTotal = reports.reduce((sum, report) => sum + report.total, 0);
+const covers = posts.filter((post) => post.data.cover).slice(0, 6);
+const regions = new Set(posts.flatMap((post) => post.data.tags ?? []));
+const latestDate = posts[0] ? fmtDate(posts[0].data.date) : '—';
+
+const ports = [
+  {
+    no: '01',
+    title: '邮票目录',
+    desc: '按年份排列的发行记录，含志号、发行日期与票图。条目页里接着写实寄和盖销的情况。',
+    href: '/archives',
+    meta: `${posts.length} 次发行`,
+    icon: 'stamp',
+  },
+  {
+    no: '02',
+    title: '邮局状态',
+    desc: '每同步一次出一份对比报告，记下新增、暂停、更名和撤销。完整名单另存为当前快照。',
+    href: '/offices',
+    meta: `${reports.length} 份报告`,
+    icon: 'office',
+  },
+  {
+    no: '03',
+    title: 'Postmark 应用',
+    desc: '桌面端的集邮管理工具，管日戳、邮资机戳、愿望清单和网点地图。这一页说明它有哪些功能。',
+    href: '/postmark',
+    meta: `v${site.postmark.version}`,
+    icon: 'app',
+  },
+];
+---
+
+<Base description={`${site.desc} 现有 ${posts.length} 次邮票发行记录、${offices.total} 个邮局网点的状态快照与每日变更记录。`}>
+  <section class="hero">
+    <div class="container hero__grid">
+      <div>
+        <span class="eyebrow">Stamp archive · Est. {site.started.slice(0, 4)}</span>
+        <h1>邮票发行记录<br />和<em>邮局状态</em></h1>
+        <p class="hero__lede">
+          收录 {site.regions.join('、')} 的邮票发行记录，每条带志号、发行日期和票图。
+          另有一份 {offices.total} 个网点的当前快照，和每同步一次就更新一份的变更记录。
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href={`${import.meta.env.BASE_URL}archives`}>
+            浏览邮票目录
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6"></path>
+            </svg>
+          </a>
+          <a class="btn btn--ghost" href={`${import.meta.env.BASE_URL}offices`}>
+            看邮局变更
+          </a>
+        </div>
+        <div class="hero__meta">
+          <span><i></i>{posts.length} 次发行</span>
+          <span><i></i>{reports.length} 份报告</span>
+          <span><i></i>{regions.size} 个地区标签</span>
+          <span><i></i>最近更新 {latestDate}</span>
+        </div>
+      </div>
+
+      <div class="hero__seal" aria-hidden="true">
+        <svg class="seal__ring" viewBox="0 0 320 320">
+          <defs>
+            <path id="seal-circle" d="M160,28 a132,132 0 1,1 0,264 a132,132 0 1,1 0,-264" fill="none" />
+          </defs>
+          <text>
+            <textPath href="#seal-circle" startOffset="0">
+              PHILATELY · POSTMARK · ARCHIVE · EST. 2024 · 邮 票 · 邮 戳 · 邮 局 ·
+            </textPath>
+          </text>
+        </svg>
+        <div class="seal__core">
+          <strong>Φάντασος</strong>
+          <small>Philately Archive</small>
+          <small>No. {String(posts.length).padStart(4, '0')}</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Ports of entry</span>
+          <h2>从哪里开始</h2>
+        </div>
+        <a class="link-more" href={`${import.meta.env.BASE_URL}search`}>搜索全站 →</a>
+      </div>
+      <div class="port-grid">
+        {ports.map((port) => (
+          <a class="port reveal" href={`${import.meta.env.BASE_URL}${port.href.replace(/^\//, '')}`}>
+            <span class="port__no">{port.no} / {port.meta}</span>
+            <h3 class="port__title">
+              {port.icon === 'stamp' && (
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M4 6.5A1.5 1.5 0 0 1 5.5 5h13A1.5 1.5 0 0 1 20 6.5v2a2.5 2.5 0 0 0 0 5v2A1.5 1.5 0 0 1 18.5 17h-13A1.5 1.5 0 0 1 4 15.5v-2a2.5 2.5 0 0 0 0-5z"></path>
+                  <path d="M12 8v8"></path>
+                </svg>
+              )}
+              {port.icon === 'office' && (
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M4 10 12 4l8 6"></path>
+                  <path d="M5 10v9h14v-9"></path>
+                  <path d="M9 19v-5h6v5"></path>
+                </svg>
+              )}
+              {port.icon === 'app' && (
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="14" rx="2"></rect>
+                  <path d="M3 9h18M8 21h8"></path>
+                </svg>
+              )}
+              {port.title}
+            </h3>
+            <p class="port__desc">{port.desc}</p>
+            <div class="port__foot">
+              <span>进入</span>
+              <span class="arrow">→</span>
+            </div>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Latest issues</span>
+          <h2>最新发行</h2>
+          <p>按发行日期倒序取最近三条。每条有独立的页面，放票图、志号和发行背景。</p>
+        </div>
+        <a class="link-more" href={`${import.meta.env.BASE_URL}archives`}>全部 {posts.length} 次 →</a>
+      </div>
+      <div class="stamp-grid">
+        {latest.map((post) => (
+          <StampCard post={post} />
+        ))}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Office log</span>
+          <h2>最近的变更</h2>
+          <p>
+            Postmark 每同步一次，就把新抓到的参考库和上一份快照逐条比对，导出一份报告，只记这一轮的变化。
+            {latestReport
+              ? `最近一次在 ${latestReport.date}，共 ${latestReport.total} 条；全部报告累计 ${reportTotal} 条。`
+              : '还没有报告，第一次同步之后会出现在这里。'}
+          </p>
+        </div>
+        <a class="link-more" href={`${import.meta.env.BASE_URL}offices`}>全部报告 →</a>
+      </div>
+
+      <div class="panel reveal">
+        {latestReport ? (
+          <>
+            <div class="report-card__counts">
+              {KIND_ORDER.filter((kind) => latestReport.counts[kind] > 0).map((kind) => (
+                <span class={`chip ${KIND_META[kind].chip}`}>
+                  {KIND_META[kind].label} {latestReport.counts[kind]}
+                </span>
+              ))}
+              <span class="small muted" style="margin-left: 4px">{latestReport.date}</span>
+            </div>
+            <ul class="report-card__preview" style="margin-top: 14px">
+              {latestReport.changes.slice(0, 4).map((change) => (
+                <li class="report-change">
+                  <span class="report-change__name">{change.name}</span>
+                  <span class="report-change__region">{change.region}</span>
+                  <span class="status-arrow">{changeLine(change)}</span>
+                </li>
+              ))}
+            </ul>
+            <div class="row" style="margin-top: 16px">
+              <a class="btn btn--ghost btn--sm" href={`${import.meta.env.BASE_URL}offices/${latestReport.date.replace(/-/g, '')}`}>
+                看这份报告
+              </a>
+              <a class="btn btn--quiet btn--sm" href={`${import.meta.env.BASE_URL}offices/snapshot`}>当前快照</a>
+            </div>
+          </>
+        ) : (
+          <p class="muted" style="margin: 0">
+            还没有报告。<a href={`${import.meta.env.BASE_URL}offices/upload`}>上传第一份</a>之后，这里显示最近一轮的变化。
+          </p>
+        )}
+      </div>
+    </section>
+
+    {covers.length > 0 && (
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Gallery</span>
+            <h2>图鉴</h2>
+            <p>票图与封片，点开看大图。</p>
+          </div>
+          <a class="link-more" href={`${import.meta.env.BASE_URL}gallery`}>进入图鉴 →</a>
+        </div>
+        <div class="gallery-grid">
+          {covers.map((post) => (
+            <a class="gallery-item" href={`${import.meta.env.BASE_URL}gallery`} style="aspect-ratio: 1/1">
+              <img src={post.data.cover} alt={post.data.title} loading="lazy" />
+              <span class="gallery-item__cap">
+                <strong>{post.data.title}</strong>
+                <span>{fmtDate(post.data.date)}</span>
+              </span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <section class="section">
+      <div class="panel" style="display:grid;gap:18px;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:center">
+        <div>
+          <span class="eyebrow">Write & publish</span>
+          <h2 style="font-size:1.6rem;margin-bottom:8px">写作台</h2>
+          <p class="muted" style="margin-bottom:0">
+            在浏览器里写 Markdown，右边实时预览。写完可以下载 .md 放进仓库，
+            也可以填一次仓库信息，用 GitHub API 直接提交。草稿存在本机浏览器里。
+          </p>
+        </div>
+        <div class="row" style="justify-content:flex-end">
+          <a class="btn btn--primary" href={`${import.meta.env.BASE_URL}studio`}>开始写作</a>
+          <a class="btn btn--ghost" href={`${import.meta.env.BASE_URL}about`}>关于站点</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="notice">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"></circle>
+          <path d="M12 8h.01M11 12h1v4h1"></path>
+        </svg>
+        <div>
+          <strong>关于数据</strong>：邮局状态来自公开参考库与实地核对，页面标注快照日期。
+          邮票信息以发行公告为准。发现错漏，可以在
+          <a href={site.socials.github} target="_blank" rel="noopener">GitHub</a> 提 issue。
+        </div>
+      </div>
+    </section>
+  </div>
+</Base>

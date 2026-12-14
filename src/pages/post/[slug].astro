@@ -1,0 +1,175 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import StampCard from '../../components/StampCard.astro';
+import { coverHref, fmtDate, postHref, publishedPosts, readingMinutes, relatedPosts } from '../../lib/post';
+import { outline } from '../../lib/markdown';
+import { stampNo, site } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('posts');
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+const base = import.meta.env.BASE_URL;
+
+const all = await publishedPosts();
+const index = all.findIndex((item) => item.id === post.id);
+const newer = index > 0 ? all[index - 1] : undefined;
+const older = index >= 0 && index < all.length - 1 ? all[index + 1] : undefined;
+
+const cover = coverHref(post.data.cover);
+const no = stampNo(post);
+const body = (post.body ?? '').trim();
+const hasBody = body.length > 0;
+const minutes = readingMinutes(body);
+const toc = outline(body).filter((item) => item.level <= 3);
+const related = relatedPosts(all, post, 3);
+const tags = post.data.tags ?? [];
+---
+
+<Base
+  title={post.data.title}
+  description={post.data.abstracts || post.data.title}
+  image={cover ?? '/images/cover.png'}
+  type="article"
+  compact
+>
+  <div class="reading-progress" data-progress aria-hidden="true"></div>
+
+  <div class="container">
+    <header class="post-header">
+      <div class="post-header__meta">
+        <a href={`${base}archives`}>邮票档案</a>
+        <span aria-hidden="true">/</span>
+        {no ? <span class="mono">{no}</span> : <span class="mono">{post.id}</span>}
+        <span aria-hidden="true">·</span>
+        <time datetime={post.data.date?.toISOString()}>{fmtDate(post.data.date)}</time>
+        {hasBody && (
+          <>
+            <span aria-hidden="true">·</span>
+            <span>约 {minutes} 分钟</span>
+          </>
+        )}
+      </div>
+
+      <h1>{post.data.title}</h1>
+
+      {post.data.abstracts && <p class="post-header__abstract">{post.data.abstracts}</p>}
+
+      {tags.length > 0 && (
+        <div class="post-tags" style="margin-top: 16px">
+          {tags.map((tag) => (
+            <a class="chip" href={`${base}tags/${encodeURIComponent(tag)}`}>{tag}</a>
+          ))}
+        </div>
+      )}
+    </header>
+
+    {cover && (
+      <figure class="post-cover" data-media>
+        <img src={cover} alt={post.data.title} width="600" height="420" />
+        <span class="media-missing" aria-hidden="true">NO IMAGE</span>
+        <figcaption>
+          图 · {no || post.id}
+          {post.data.date ? ` · ${fmtDate(post.data.date)}` : ''}
+        </figcaption>
+      </figure>
+    )}
+
+    <div class="post-layout">
+      <article class="prose" id="article-body" data-article>
+        {hasBody ? (
+          <Content />
+        ) : (
+          <div class="panel" style="padding: 22px; margin-bottom: 8px">
+            <div class="divider-label" style="margin-top: 0">条目信息</div>
+            <p class="muted" style="margin-top: 0">这条记录目前只有发行信息，正文还没写。</p>
+            <div class="spec-list">
+              <div><dt>志号</dt><dd class="mono">{no || post.id}</dd></div>
+              <div><dt>发行日期</dt><dd>{fmtDate(post.data.date) || '—'}</dd></div>
+              <div><dt>标签</dt><dd>{tags.join(' · ') || '—'}</dd></div>
+              <div><dt>票图</dt><dd>{post.data.cover ? '已提供' : '未提供'}</dd></div>
+            </div>
+            <p class="small muted" style="margin-top: 14px; margin-bottom: 0">
+              补正文：打开 <a href={`${base}studio`}>写作台</a> 载入这条，写完后导出覆盖同名文件。
+            </p>
+          </div>
+        )}
+
+        <footer class="post-foot">
+          <div class="row">
+            <span class="mono small muted">{no || post.id}</span>
+            {tags.slice(0, 2).map((tag) => (
+              <a class="chip" href={`${base}tags/${encodeURIComponent(tag)}`}>{tag}</a>
+            ))}
+          </div>
+          <div class="row">
+            <a class="btn btn--quiet btn--sm" href={`${base}gallery`}>在图鉴里看</a>
+            <button class="btn btn--quiet btn--sm" type="button" data-copy-link>
+              复制链接
+            </button>
+          </div>
+        </footer>
+      </article>
+
+      <aside class="toc" data-toc hidden>
+        <h2>本页目录</h2>
+        <ol data-toc-list></ol>
+        <p class="small muted" style="margin-top: 14px">
+          最后整理于 {fmtDate(post.data.date)} · {site.author}
+        </p>
+      </aside>
+    </div>
+
+    <nav class="post-nav" aria-label="相邻文章">
+      {newer ? (
+        <a href={postHref(newer)}>
+          <span>← 更新的一篇</span>
+          <strong>{newer.data.title}</strong>
+        </a>
+      ) : (
+        <span />
+      )}
+      {older ? (
+        <a href={postHref(older)}>
+          <span>更早的一篇 →</span>
+          <strong>{older.data.title}</strong>
+        </a>
+      ) : (
+        <span />
+      )}
+    </nav>
+
+    {related.length > 0 && (
+      <section class="section" style="margin-top: 48px">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Continue</p>
+            <h2>相关条目</h2>
+          </div>
+          <a class="link-more" href={`${base}archives`}>全部档案 →</a>
+        </div>
+        <div class="stamp-grid">
+          {related.map((item) => (
+            <StampCard post={item} compact />
+          ))}
+        </div>
+      </section>
+    )}
+  </div>
+
+  <div class="lightbox" data-lightbox hidden>
+    <button class="lightbox__close" type="button" data-lightbox-close aria-label="关闭">×</button>
+    <figure>
+      <img alt="" data-lightbox-img />
+      <figcaption data-lightbox-cap></figcaption>
+    </figure>
+  </div>
+
+  <script>
+    import '../../scripts/post';
+  </script>
+</Base>

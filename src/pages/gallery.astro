@@ -1,0 +1,99 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import { coverHref, fmtDate, publishedPosts } from '../lib/post';
+import { stampNo } from '../lib/site';
+
+const posts = await publishedPosts();
+const items = posts
+  .map((post) => ({ post, cover: coverHref(post.data.cover) }))
+  .filter((item): item is { post: (typeof posts)[number]; cover: string } => Boolean(item.cover));
+
+const base = import.meta.env.BASE_URL;
+
+const tagCounts = new Map<string, number>();
+for (const { post } of items) {
+  for (const tag of post.data.tags ?? []) tagCounts.set(tag, (tagCounts.get(tag) ?? 0) + 1);
+}
+const tags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'zh-Hans-CN'));
+---
+
+<Base title="图鉴" description="全部票图的缩略浏览，支持按标签筛选与灯箱放大。">
+  <PageHero
+    kicker="Atlas · 图鉴"
+    title="邮票图鉴"
+    lede="只放有封面的条目。点开看原图，左右键翻页，Esc 关闭。上面的筛选按标签走，和档案页的标签一致。"
+    mark="ATLAS"
+  >
+    <span slot="meta">{items.length} 张图</span>
+    <span slot="meta">{tags.length} 个标签</span>
+    <span slot="meta"><a href={`${base}archives`}>回到档案</a></span>
+  </PageHero>
+
+  <div class="container">
+    {items.length === 0 && (
+      <div class="empty">
+        <strong>还没有可看的票图</strong>
+        文章的 frontmatter 里加上 <span class="mono">cover</span> 就会出现。
+      </div>
+    )}
+
+    {items.length > 0 && (
+      <>
+        <div class="toolbar" style="margin-bottom: 16px">
+          <div class="filter-chips">
+            <button class="filter-chip" type="button" data-filter="*" aria-pressed="true">
+              全部 <span class="count">{items.length}</span>
+            </button>
+            {tags.map(([tag, count]) => (
+              <button class="filter-chip" type="button" data-filter={tag} aria-pressed="false">
+                {tag} <span class="count">{count}</span>
+              </button>
+            ))}
+          </div>
+          <span class="grow"></span>
+          <span class="status-line" data-gallery-count>{items.length} 张</span>
+        </div>
+
+        <div class="gallery-grid">
+          {items.map(({ post, cover }, index) => (
+            <button
+              class="gallery-item"
+              type="button"
+              data-gallery-item
+              data-index={index}
+              data-tags={(post.data.tags ?? []).join(' ')}
+              data-full={cover}
+              data-caption={`${post.data.title}${stampNo(post) ? ` · ${stampNo(post)}` : ''}`}
+              aria-label={`放大查看：${post.data.title}`}
+            >
+              <img src={cover} alt={post.data.title} loading="lazy" decoding="async" data-media-img />
+              <span class="media-missing" aria-hidden="true">NO IMAGE</span>
+              <span class="gallery-item__cap">
+                <strong>{post.data.title}</strong>
+                <span>
+                  {stampNo(post) || post.id}
+                  {post.data.date ? ` · ${fmtDate(post.data.date)}` : ''}
+                </span>
+              </span>
+            </button>
+          ))}
+        </div>
+      </>
+    )}
+  </div>
+
+  <div class="lightbox" data-lightbox hidden>
+    <button class="lightbox__close" type="button" data-lightbox-close aria-label="关闭">×</button>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" data-lightbox-prev aria-label="上一张">‹</button>
+    <button class="lightbox__nav lightbox__nav--next" type="button" data-lightbox-next aria-label="下一张">›</button>
+    <figure>
+      <img alt="" data-lightbox-img />
+      <figcaption data-lightbox-cap></figcaption>
+    </figure>
+  </div>
+
+  <script>
+    import '../scripts/gallery';
+  </script>
+</Base>

@@ -1,0 +1,402 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import { site } from '../lib/site';
+
+const base = import.meta.env.BASE_URL;
+const app = site.postmark;
+
+const stats = [
+  { value: '20', label: '功能页', hint: '从录入到退信查询' },
+  { value: '44', label: '成就徽章', hint: '8 个类别' },
+  { value: '1648', label: '港澳台网点', hint: '邮局 + 代办所' },
+  { value: '329', label: '地级行政区', hint: '地图可下钻' },
+];
+
+interface Feature {
+  title: string;
+  desc: string;
+  items: string[];
+  icon: string;
+}
+
+const groups: { label: string; note: string; features: Feature[] }[] = [
+  {
+    label: '记录',
+    note: '日戳记录字段多，录入被拆成几步，中途可以回来接着填。',
+    features: [
+      {
+        title: '日戳录入',
+        icon: 'M4 6.5A1.5 1.5 0 0 1 5.5 5h13A1.5 1.5 0 0 1 20 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5zM8 5v14',
+        desc: '省、市、县三级联动，机构号按网点名称反查。',
+        items: ['名称模糊匹配分绿、橙两档提示', '戳号与材质必填，可标邮资机或风景日戳', '邮局类型覆盖营业、投递部、主题邮局、临时邮局与假邮局'],
+      },
+      {
+        title: '邮资机戳',
+        icon: 'M4 8h16v10H4zM7 8V5h10v3M8 12h3M8 15h6',
+        desc: '机戳单独成表，字段与日戳不同，可以互相移植。',
+        items: ['型号、编号、上环下环、表头、打印日期、打印网点', '图片、详情与排序', '从已录入的日戳一键移植基础信息'],
+      },
+      {
+        title: '愿望清单',
+        icon: 'M12 4v16M4 12h16',
+        desc: '想盖但还没盖到的网点，单独排一张表。',
+        items: ['按省、市、县挑候选网点，可批量加入', '状态流转：待寄 → 已寄 → 已回，或放弃', '求戳闭环：寄信后自动建一条待回日戳，超期 30 / 60 天提醒'],
+      },
+      {
+        title: '国际退信',
+        icon: 'M4 7l8 6 8-6M4 7v10h16V7',
+        desc: '退信单独记录，按寄出、到达、退回、收到四段时间轴排。',
+        items: ['寄出、到达、退回、收到四段时间轴', '邮路示意与退信原因', 'JSON / Excel 导出'],
+      },
+    ],
+  },
+  {
+    label: '检索与呈现',
+    note: '记录攒到几百条以后，主要靠检索和筛选来找。',
+    features: [
+      {
+        title: '全局搜索',
+        icon: 'M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-3.5-3.5',
+        desc: 'Ctrl + K 打开搜索面板，机构号、邮件号、邮编、日期都能输。',
+        items: ['8 位机构号、13 位邮件号、6 位邮编、2 位国家代码、日期', '容错匹配分四级，结果按类型分组排序', '空态给近似建议，不会只回一句「无结果」'],
+      },
+      {
+        title: '记录检索',
+        icon: 'M4 6h16M4 12h10M4 18h13',
+        desc: '列表页用来翻，详情弹窗用来看单条。',
+        items: ['排序、关键字、高级筛选，每页 20 条', '详情里可上一条 / 下一条连续看', '每次保存留 5 个历史版本，可回退'],
+      },
+      {
+        title: '网点地图',
+        icon: 'M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11zM12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z',
+        desc: '全国、省、市三级下钻，边界数据都在本地。',
+        items: ['全国 + 34 省 + 329 市的边界数据随包分发', '已收集实心、未收集空心，一眼看出缺口', '可选 OSM 瓦片，GCJ-02 与 WGS84 自动换算'],
+      },
+      {
+        title: '统计',
+        icon: 'M5 19V9M12 19V5M19 19v-7',
+        desc: '顶部九张概览卡，下面按四个维度分页。',
+        items: ['省份排行、采集趋势、日历热力图、覆盖率仪表盘', '邮资机 Top 10，分省四图四表', '整页导出 PNG，年度总结也是 PNG'],
+      },
+      {
+        title: '成就',
+        icon: 'M8 4h8v5a4 4 0 0 1-8 0zM6 20h12M12 13v7',
+        desc: '按省份统计收集进度，在地图上点亮。',
+        items: ['44 枚徽章分 8 类，条件写在本地', '点亮地图，按省份达成度着色', '不影响主流程，关掉也能用'],
+      },
+      {
+        title: '邮戳画廊',
+        icon: 'M4 5h16v14H4zM4 15l4-4 3 3 3-3 6 6',
+        desc: '图片按比例规整，日戳 1:1、机戳 5:2。',
+        items: ['状态标签与筛选', '图片可追溯到对应记录', '大图查看，不打断列表'],
+      },
+    ],
+  },
+  {
+    label: '数据与运维',
+    note: '单机工具的风险主要在数据丢失，备份、归档和导入导出都单独做了。',
+    features: [
+      {
+        title: '网点检索',
+        icon: 'M4 10l8-6 8 6M5 10v9h14v-9M9 19v-5h6v5',
+        desc: 'base 是现役参考库，base_old 是归档。',
+        items: ['详情弹窗直接给出地址、邮编与状态', '一键把网点信息预填进录入表单', '撤销与更名不会丢，只是搬进归档表'],
+      },
+      {
+        title: '港澳台网点',
+        icon: 'M4 12h16M12 4a8 8 0 0 1 0 16 8 8 0 0 1 0-16z',
+        desc: '境外数据单独维护，字段与内地不完全一样。',
+        items: ['香港 119、澳门 17、台湾邮局 1277 + 代办所 371', '支持从官方页面抓取并合并', '编码差异（UTF-8 / BOM）在导入时统一'],
+      },
+      {
+        title: '数据安全',
+        icon: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z',
+        desc: '六张表和图片目录可以整体备份与恢复。',
+        items: ['六张表 + 图片整体备份与恢复，带 base 签名与版本号', '回收站保留 30 天', '图片目录可迁移，路径自动重写'],
+      },
+      {
+        title: '导入导出',
+        icon: 'M12 3v12M7 10l5 5 5-5M4 21h16',
+        desc: 'Excel、CSV、JSON 都能导入导出，模板随应用提供。',
+        items: ['按字段映射导入，判重后再写入', '愿望清单可导出地址标签', 'JSON 保留完整字段，便于脚本处理'],
+      },
+      {
+        title: '录入效率',
+        icon: 'M13 3 4 14h6l-1 7 9-11h-6z',
+        desc: '连续录入时常用的几个快捷键和批量操作。',
+        items: ['保存并继续、同网点追加戳号、草稿自动保存', 'Ctrl + S 保存、Ctrl + V 粘贴图片、Esc 关闭', '复制上一条、最近网点、扫码枪直接输入'],
+      },
+      {
+        title: '抓取与比对',
+        icon: 'M4 7h16M4 12h16M4 17h10M18 14v6M15 17h6',
+        desc: '抓取结果先比对再写入，改动留记录。',
+        items: ['31 个省级行政区的 POST 与 SPB 两类页面', 'GBK CSV 解析后与本地 base 对比', '撤销、更名转入 base_old 并记录原因与时间'],
+      },
+    ],
+  },
+];
+
+const sidebar = [
+  { label: '总览', on: true },
+  { label: '日戳记录' },
+  { label: '邮资机戳' },
+  { label: '邮戳画廊' },
+  { label: '愿望清单' },
+  { label: '网点地图' },
+  { label: '统计' },
+  { label: '成就' },
+  { label: '工具箱' },
+  { label: '网点检索' },
+  { label: '港澳台' },
+  { label: '设置' },
+];
+
+const chart = [38, 52, 44, 61, 49, 70, 58, 66, 47, 55, 73, 62];
+
+const specs = [
+  ['版本', `${app.version}（MIT 许可）`],
+  ['运行形态', app.runtime],
+  ['平台', app.platform],
+  ['技术栈', 'Electron · 原生 JS · ECharts 5.5 · xlsx · JsBarcode · iconv-lite'],
+  ['数据存放', '本机文件加 localStorage。参考库与地图数据随包分发，可增量更新'],
+  ['网络', '只访问回环地址。抓取与 17TRACK 查询需要手动触发'],
+  ['仓库', app.repo.replace('https://', '')],
+];
+---
+
+<Base
+  title="Postmark · 新一代集邮管理系统"
+  description="Postmark 是一个本地优先的桌面集邮管理工具：日戳与邮资机戳录入、愿望清单与求戳闭环、网点地图、统计与成就、参考库抓取比对。本文完整介绍它的功能边界。"
+>
+  <PageHero
+    kicker="Desktop app · Postmark"
+    title="新一代集邮管理系统"
+    lede="跑在自己电脑上的集邮数据库。录入日戳和邮资机戳，管理愿望清单，把收集进度画到地图上。不联网也能用，数据存在本机文件里。"
+    mark="POSTMARK"
+  >
+    <span slot="meta">v{app.version} · MIT</span>
+    <span slot="meta">Electron · 本地服务 127.0.0.1:19876</span>
+    <span slot="meta">Windows 便携版 / 安装包</span>
+    <span slot="meta">
+      <a href={app.repo} target="_blank" rel="noopener">GitHub 仓库 ↗</a>
+    </span>
+  </PageHero>
+
+  <div class="container">
+    <section class="section" style="margin-top:0">
+      <div class="stat-grid">
+        {stats.map((stat) => (
+          <div class="stat">
+            <span class="stat__value">{stat.value}</span>
+            <span class="stat__label">{stat.label}</span>
+            <span class="stat__hint">{stat.hint}</span>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Why</span>
+          <h2>它想解决什么</h2>
+          <p>
+            集邮的数据分得很散。一把戳要记机构号、戳号和材质，还有使用日期。一家邮局有地址、邮编和营业状态。
+            一次实寄还牵着邮件编号和回执。用表格也能存，但几份表之间对不上。Postmark 把这些关系放进同一个数据库，
+            每类记录配一个查询入口。
+          </p>
+        </div>
+      </div>
+
+      <div class="panel" style="display:grid;gap:14px">
+        <p style="margin:0">
+          <strong>数据在本机。</strong>Electron 主进程在 127.0.0.1:19876 起一个 HTTP 服务，界面就是普通网页。
+          不需要登录，也不上传任何内容。备份是一个文件，换机器时复制目录即可。
+        </p>
+        <p style="margin:0">
+          <strong>录入按「先选网点、再填戳」的顺序走。</strong>省市区三级联动，机构号按网点名反查，
+          保存后可以接着录下一条，同一网点还能追加戳号。连着录几十条时，手不用离开键盘。
+        </p>
+        <p style="margin:0">
+          <strong>参考库会变。</strong>网点会撤销、更名或暂停营业。应用把抓取、比对和归档拆成几步，
+          每一步都能单独重跑，改过的记录留着原因和时间。
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Interface</span>
+          <h2>界面长什么样</h2>
+          <p>左侧固定导航，右侧是内容区。下面是总览页的布局示意，按应用的实际排版画的，不是截图。</p>
+        </div>
+      </div>
+
+      <div class="app-mock reveal">
+        <div class="app-mock__bar">
+          <i></i><i></i><i></i>
+          <span>Postmark — 总览 · 127.0.0.1:19876</span>
+        </div>
+        <div class="app-mock__body">
+          <div class="app-mock__side">
+            <b>记录</b>
+            {sidebar.slice(0, 4).map((item) => <span class={item.on ? 'on' : ''}>{item.label}</span>)}
+            <b>查看</b>
+            {sidebar.slice(5, 8).map((item) => <span class={item.on ? 'on' : ''}>{item.label}</span>)}
+            <b>数据</b>
+            {sidebar.slice(8, 11).map((item) => <span class={item.on ? 'on' : ''}>{item.label}</span>)}
+          </div>
+          <div class="app-mock__main">
+            <div class="app-mock__kpis">
+              <div class="app-mock__kpi"><b>1,284</b><span>日戳记录</span></div>
+              <div class="app-mock__kpi"><b>96</b><span>邮资机戳</span></div>
+              <div class="app-mock__kpi"><b>23 / 34</b><span>省级覆盖</span></div>
+              <div class="app-mock__kpi"><b>17</b><span>待回求戳</span></div>
+            </div>
+            <div class="app-mock__chart">
+              {chart.map((height) => <i style={`height:${height}%`}></i>)}
+            </div>
+            <div class="app-mock__rows">
+              <div class="app-mock__row">
+                <span>北京市东城区 · 东单邮政所</span><span>京A · 1 号戳</span><span>10-18</span>
+              </div>
+              <div class="app-mock__row">
+                <span>上海市黄浦区 · 外滩邮政支局</span><span>沪A · 3 号戳</span><span>10-21</span>
+              </div>
+              <div class="app-mock__row">
+                <span>广东省广州市 · 署前路邮政所</span><span>粤A · 2 号戳</span><span>11-02</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {groups.map((group) => (
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">{group.label}</span>
+            <h2>{group.label === '记录' ? '录入' : group.label === '检索与呈现' ? '检索与查看' : '数据与维护'}</h2>
+            <p>{group.note}</p>
+          </div>
+        </div>
+        <div class="feature-grid">
+          {group.features.map((feature) => (
+            <article class="feature">
+              <span class="feature__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d={feature.icon}></path>
+                </svg>
+              </span>
+              <h3>{feature.title}</h3>
+              <p>{feature.desc}</p>
+              <ul>
+                {feature.items.map((item) => <li>{item}</li>)}
+              </ul>
+            </article>
+          ))}
+        </div>
+      </section>
+    ))}
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Pipeline</span>
+          <h2>参考库是怎么更新的</h2>
+          <p>更新按抓取、比对和归档几步走，每一步都能单独重跑，也能看到改了什么。</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div>
+            <h3>抓取</h3>
+            <p>按 31 个省级行政区分别拉取 POST（网点）与 SPB（代办点）页面，原样存成 GBK 编码的 CSV。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>解析与清洗</h3>
+            <p>按列名映射到统一字段，剥掉名称里的「（暂停）」这类状态后缀，单独记成状态。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>比对</h3>
+            <p>与本地 base 逐条比对：新增、字段有变化和消失。多阶名称匹配处理「XX邮政所」与「XX邮政支局」这类改写。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>归档</h3>
+            <p>撤销与更名的网点转进 base_old，写明原因与归档时间。现役 base 只留能用的。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>同步到本站</h3>
+            <p>
+              每次同步会导出一份 <span class="mono">office-status-yyyymmdd.md</span>，只记这一轮新增、暂停、更名和撤销的网点。
+              放到 <span class="mono">src/content/office-status/</span> 就是本站的
+              <a href={`${base}offices`}>变更记录</a>；完整名单另外导成
+              <span class="mono">src/data/offices.json</span>，渲染成
+              <a href={`${base}offices/snapshot`}>当前快照</a>。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Specs</span>
+          <h2>技术规格</h2>
+        </div>
+      </div>
+      <dl class="spec-list">
+        {specs.map(([key, value]) => (
+          <div>
+            <dt>{key}</dt>
+            <dd>{value}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Limits</span>
+          <h2>它不做的事</h2>
+        </div>
+      </div>
+      <div class="panel">
+        <ul class="muted" style="margin:0;padding-left:1.2em;display:grid;gap:8px;font-size:0.9rem">
+          <li>不是官方工具，机构号与邮编以邮政官方渠道为准。</li>
+          <li>没有多端同步：数据在本机，换机器靠备份文件。</li>
+          <li>地图底图需要自行准备 OSM 瓦片，默认只用本地 GeoJSON 边界。</li>
+          <li>17TRACK 查询受第三方接口限制，平信没有单号，只能做统计。</li>
+          <li>只在 Windows 上打包验证过，其他平台未测试。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="panel" style="display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between">
+        <div>
+          <span class="eyebrow" style="margin-bottom:6px">Try it</span>
+          <h2 style="font-size:1.4rem;margin:0 0 4px">先看看数据，再决定装不装</h2>
+          <p class="muted" style="margin:0">本站的邮局状态页用的就是 Postmark 的参考库抽样，可以直接检索。</p>
+        </div>
+        <div class="row">
+          <a class="btn btn--primary" href={`${base}offices`}>打开邮局状态</a>
+          <a class="btn btn--ghost" href={app.repo} target="_blank" rel="noopener">查看源码</a>
+        </div>
+      </div>
+    </section>
+  </div>
+</Base>

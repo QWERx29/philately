@@ -1,0 +1,55 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import { site } from '../lib/site';
+
+const page = (await getCollection('pages')).find((entry) => entry.id === 'about');
+const { Content } = page ? await render(page) : { Content: null };
+const base = import.meta.env.BASE_URL;
+---
+
+<Base title="关于" description={`${site.author} 的集邮档案与邮局记录。`}>
+  <PageHero
+    kicker="About"
+    title={page?.data.title ?? '关于'}
+    lede="记录我收的票、去过的邮局，以及从发行公告里抄下来的条目。"
+    mark="ABOUT"
+  >
+    <span slot="meta">{site.author}</span>
+    <span slot="meta">始于 {site.started}</span>
+    <span slot="meta"><a href={`${base}rss.xml`}>RSS</a></span>
+  </PageHero>
+
+  <div class="container">
+    <div class="post-layout">
+      <article class="prose">
+        {Content ? <Content /> : <p class="muted">还没有写关于页。</p>}
+      </article>
+
+      <aside>
+        <div class="panel">
+          <div class="panel-head"><h3>站点信息</h3></div>
+          <div class="panel-body">
+            <div class="spec-list spec-list--stack" style="border-top: 0">
+              <div><dt>作者</dt><dd>{site.author}</dd></div>
+              <div><dt>起始</dt><dd class="mono">{site.started}</dd></div>
+              <div><dt>仓库</dt><dd><a href={site.socials.github} target="_blank" rel="noopener">GitHub</a></dd></div>
+              <div><dt>生成</dt><dd class="mono">Astro · 静态</dd></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" style="margin-top: 14px">
+          <div class="panel-head"><h3>接下来去哪</h3></div>
+          <div class="panel-body stack">
+            <a class="link-more" href={`${base}archives`}>邮票档案 →</a>
+            <a class="link-more" href={`${base}offices`}>邮局状态 →</a>
+            <a class="link-more" href={`${base}postmark`}>Postmark 是什么 →</a>
+            <a class="link-more" href={`${base}studio`}>写作台 →</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</Base>

@@ -1,0 +1,46 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import { site } from '../lib/site';
+
+const base = import.meta.env.BASE_URL;
+
+const routes = [
+  { href: `${base}archives`, label: '邮票目录', note: '按年份翻全部发行记录' },
+  { href: `${base}offices`, label: '邮局状态', note: '每同步一次的对比报告' },
+  { href: `${base}gallery`, label: '邮票图鉴', note: '票图与封片的灯箱浏览' },
+  { href: `${base}studio`, label: '写作台', note: '写文章并导出或提交' },
+];
+---
+
+<Base title="页面走丢了" description="没有找到这一页。">
+  <PageHero
+    kicker="404 · 查无此页"
+    title="页面不存在"
+    lede="链接可能过期，或者这条记录还没写。下面的入口都能回去。"
+    mark="404"
+  >
+    <span slot="meta">{site.author}</span>
+    <span slot="meta">缺页记录</span>
+  </PageHero>
+
+  <div class="container">
+    <div class="port-grid">
+      {routes.map((route, index) => (
+        <a class="port" href={route.href}>
+          <span class="port__no">{String(index + 1).padStart(2, '0')}</span>
+          <h3 class="port__title">{route.label}</h3>
+          <p class="port__desc">{route.note}</p>
+          <div class="port__foot">
+            <span>进入</span>
+            <span class="arrow">→</span>
+          </div>
+        </a>
+      ))}
+    </div>
+
+    <div class="status-line" style="margin-top: 22px">
+      也可以 <a href={`${base}search`}>搜索全站</a>，或者 <a href={`${base}`}>回到首页</a>。
+    </div>
+  </div>
+</Base>

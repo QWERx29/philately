@@ -1,0 +1,73 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import { fmtDate, publishedPosts, tagCounts } from '../../lib/post';
+
+const posts = await publishedPosts();
+const tags = tagCounts(posts);
+const base = import.meta.env.BASE_URL;
+const max = Math.max(...tags.map((tag) => tag.count), 1);
+
+/** 每个标签最近一次的更新日期 */
+const latest = new Map<string, Date | undefined>();
+for (const post of posts) {
+  for (const tag of post.data.tags ?? []) {
+    const date = post.data.date;
+    const current = latest.get(tag);
+    if (!current || (date && date > current)) latest.set(tag, date);
+  }
+}
+---
+
+<Base title="标签" description="按地区、主题与邮路类型整理的标签索引。">
+  <PageHero
+    kicker="Index · 标签"
+    title="标签索引"
+    lede="地区、主题、邮路类型都算标签。记录越多的标签字号越大，点进去看该标签下的全部条目。"
+    mark="TAGS"
+  >
+    <span slot="meta">{tags.length} 个标签</span>
+    <span slot="meta">{posts.length} 篇记录</span>
+  </PageHero>
+
+  <div class="container">
+    {tags.length === 0 && <div class="empty"><strong>还没有标签</strong>文章加上 tags 后会出现在这里。</div>}
+
+    {tags.length > 0 && (
+      <div class="panel" style="padding: 24px 22px">
+        <div class="tag-cloud" style="display: flex; flex-wrap: wrap; gap: 12px 14px; align-items: baseline">
+          {tags.map(({ tag, count }) => {
+            const scale = 0.95 + (count / max) * 0.95;
+            return (
+              <a
+                class="chip chip--accent"
+                href={`${base}tags/${encodeURIComponent(tag)}/`}
+                style={`font-size: ${scale.toFixed(2)}rem; padding: ${count > 2 ? '9px 16px' : '7px 13px'}`}
+              >
+                {tag}
+                <span class="mono" style="opacity: 0.65; margin-left: 7px">{count}</span>
+              </a>
+            );
+          })}
+        </div>
+      </div>
+    )}
+
+    {tags.length > 0 && (
+      <>
+        <div class="divider-label">按记录数排列</div>
+        <ul class="archive-list">
+          {tags.map(({ tag, count }) => (
+            <li>
+              <a href={`${base}tags/${encodeURIComponent(tag)}/`}>
+                <time class="mono">{String(count).padStart(2, '0')}</time>
+                <span class="title">{tag}</span>
+                <span class="tags">最近 {fmtDate(latest.get(tag))}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </>
+    )}
+  </div>
+</Base>

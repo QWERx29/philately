@@ -1,0 +1,357 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import StatusChip from '../../components/StatusChip.astro';
+import { regionLabel, statusMeta, summarize, STATUS_ORDER, type OfficeData } from '../../lib/offices';
+import officeFile from '../../data/offices.json';
+
+const data = officeFile as OfficeData;
+const offices = [...data.offices].sort(
+  (a, b) =>
+    a.province.localeCompare(b.province, 'zh-Hans-CN') ||
+    a.city.localeCompare(b.city, 'zh-Hans-CN') ||
+    a.name.localeCompare(b.name, 'zh-Hans-CN'),
+);
+
+const summary = summarize(offices);
+const counts = new Map(summary.byStatus.map((entry) => [entry.status, entry.count]));
+const statuses = summary.byStatus.map((entry) => entry.status);
+const openCount = counts.get('营业') ?? 0;
+const closedCount = offices.filter((o) => ['暂停', '装修中', '临时停业'].includes(o.status)).length;
+const goneCount = offices.filter((o) => ['已撤销', '更名'].includes(o.status)).length;
+const provinces = [...new Set(offices.map((o) => o.province))].sort((a, b) => a.localeCompare(b, 'zh-Hans-CN'));
+const latestEvents = offices
+  .flatMap((office) => office.history.map((event) => ({ ...event, office })))
+  .sort((a, b) => b.date.localeCompare(a.date))
+  .slice(0, 4);
+---
+
+<Base
+  title="当前快照 · 邮局状态"
+  description={`收录 ${summary.total} 个邮政网点的当前营业状态，覆盖 ${summary.provinces} 个省级行政区。支持检索、筛选、状态变更与导出。`}
+>
+  <PageHero
+    kicker="Snapshot · 当前快照"
+    title="哪些邮局还开着"
+    lede={`${summary.total} 个网点的当前状态，来自 Postmark 参考库 ${data.snapshot} 的快照。这份是完整名单；某一轮同步改了哪些，看「变更记录」。`}
+    mark="STATUS"
+  >
+    <span slot="meta">快照 {data.snapshot}</span>
+    <span slot="meta">{summary.total} 个网点</span>
+    <span slot="meta">{summary.provinces} 个省级行政区</span>
+    <a class="link-more" href={`${import.meta.env.BASE_URL}offices`} style="margin-left:auto">看每日变更 →</a>
+  </PageHero>
+
+  <div class="container">
+    <div class="notice notice--warn" style="margin-bottom: 22px">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+        <path d="M12 9v4M12 17h.01"></path>
+        <path d="M10.3 3.9 2.6 17a1.8 1.8 0 0 0 1.6 2.7h15.6A1.8 1.8 0 0 0 21.4 17L13.7 3.9a1.8 1.8 0 0 0-3.4 0Z"></path>
+      </svg>
+      <div>
+        <strong>这是基准名单，不是每天的变化。</strong>
+        每天改了什么，记在「变更记录」的 office-status-yyyymmdd.md 里。这一页放的是当前完整快照，
+        表格里的「更新状态」只改本机浏览器，点「导出数据」下载 <span class="mono">offices.json</span>
+        替换 <span class="mono">src/data/offices.json</span> 后才会真正发布。
+      </div>
+    </div>
+
+    <section class="stat-grid" id="office-stats">
+      <div class="stat">
+        <span class="stat__value" data-stat="total">{summary.total}</span>
+        <span class="stat__label">收录网点</span>
+        <span class="stat__hint">{summary.provinces} 个省级行政区</span>
+      </div>
+      <div class="stat">
+        <span class="stat__value" data-stat="open">{openCount}</span>
+        <span class="stat__label">正常营业</span>
+        <span class="stat__hint">可办理邮政业务</span>
+      </div>
+      <div class="stat">
+        <span class="stat__value" data-stat="closed">{closedCount}</span>
+        <span class="stat__label">暂停 / 停业</span>
+        <span class="stat__hint">含装修中与临时停业</span>
+      </div>
+      <div class="stat stat--accent">
+        <span class="stat__value" data-stat="gone">{goneCount}</span>
+        <span class="stat__label">撤销 / 更名</span>
+        <span class="stat__hint">已从现役参考库归档</span>
+      </div>
+    </section>
+
+    <section class="section" style="margin-top: 26px">
+      <div class="toolbar">
+        <div class="grow">
+          <input
+            class="input input--search"
+            id="office-search"
+            type="search"
+            placeholder="搜网点名、地址、邮编、区县…"
+            aria-label="搜索网点"
+            autocomplete="off"
+          />
+        </div>
+        <select class="select" id="office-province" aria-label="按省级行政区筛选" style="width: auto; min-width: 150px">
+          <option value="">全部省级行政区</option>
+          {provinces.map((province) => (
+            <option value={province}>{province}</option>
+          ))}
+        </select>
+        <select class="select" id="office-sort" aria-label="排序" style="width: auto; min-width: 132px">
+          <option value="region">按地区排序</option>
+          <option value="name">按名称排序</option>
+          <option value="since-desc">最近变更在前</option>
+          <option value="since-asc">最早变更在前</option>
+        </select>
+        <button class="btn btn--ghost btn--sm" type="button" data-open-add>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M12 5v14M5 12h14"></path>
+          </svg>
+          新增网点
+        </button>
+        <button class="btn btn--ghost btn--sm" type="button" data-open-changes>
+          本地改动 <span class="chip chip--muted" id="local-count">0</span>
+        </button>
+        <button class="btn btn--primary btn--sm" type="button" data-export>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M12 3v12M7 10l5 5 5-5M4 21h16"></path>
+          </svg>
+          导出数据
+        </button>
+      </div>
+
+      <div class="filter-chips" style="margin: 14px 0 12px" id="office-status-filter" role="group" aria-label="按状态筛选">
+        <button class="filter-chip" type="button" data-status="" aria-pressed="true">
+          全部 <span class="count" data-count="total">{summary.total}</span>
+        </button>
+        {statuses.map((status) => (
+          <button class="filter-chip" type="button" data-status={status} aria-pressed="false">
+            {status} <span class="count" data-count={status}>{counts.get(status) ?? 0}</span>
+          </button>
+        ))}
+      </div>
+
+      <div class="panel panel--flush">
+        <div class="table-wrap table-wrap--flat">
+          <table class="board" id="office-table">
+            <thead>
+              <tr>
+                <th scope="col">网点</th>
+                <th scope="col">邮编</th>
+                <th scope="col">状态</th>
+                <th scope="col">生效日期</th>
+                <th scope="col">地址 / 备注</th>
+              </tr>
+            </thead>
+            <tbody id="office-tbody">
+              {offices.map((office) => (
+                <tr
+                  class="office-row"
+                  tabindex="0"
+                  data-id={office.id}
+                  data-name={office.name}
+                  data-province={office.province}
+                  data-city={office.city}
+                  data-county={office.county}
+                  data-postcode={office.postcode}
+                  data-status={office.status}
+                  data-since={office.since}
+                  data-address={office.address}
+                  data-note={office.note ?? ''}
+                  data-history={JSON.stringify(office.history)}
+                >
+                  <td>
+                    <div class="cell-name">
+                      <span class="dot" aria-hidden="true"></span>
+                      {office.name}
+                    </div>
+                    <div class="cell-sub">{regionLabel(office)}</div>
+                  </td>
+                  <td class="mono">{office.postcode}</td>
+                  <td>
+                    <StatusChip status={office.status} />
+                  </td>
+                  <td class="mono">{office.since}</td>
+                  <td>
+                    <div class="cell-addr" title={office.address}>{office.address}</div>
+                    {office.note && <div class="cell-sub">{office.note}</div>}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <div class="table-empty" id="office-empty" hidden>
+          <strong>没有匹配的网点</strong>
+          换一个关键词，或把状态筛选切回「全部」。
+        </div>
+        <div class="pager" id="office-pager" style="padding: 12px"></div>
+      </div>
+
+      <p class="small muted" style="margin-top: 12px">
+        表格显示 <span id="office-shown">0</span> 条。状态含义见上方筛选按钮的悬停说明。
+        最近变更：{latestEvents.map((event) => `${event.date} ${event.office.name} ${event.status}`).join('；')}。
+      </p>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Status legend</span>
+          <h2>状态怎么读</h2>
+          <p>状态值沿用参考库的标注，没有重新归类。卡片下方标了该状态还能不能用邮。</p>
+        </div>
+      </div>
+      <div class="feature-grid">
+        {STATUS_ORDER.filter((status) => counts.has(status)).map((status) => {
+          const meta = statusMeta(status);
+          return (
+            <article class="feature">
+              <StatusChip status={status} />
+              <h3 style="margin-top:6px">{meta.label} · {counts.get(status)} 个</h3>
+              <p>{meta.desc}</p>
+              <p class="small" style="color:var(--ink-3)">
+                {meta.usable ? '可正常用邮或仍可盖戳' : '不建议按「可盖戳」安排行程'}
+              </p>
+            </article>
+          );
+        })}
+      </div>
+    </section>
+  </div>
+
+  <!-- 详情抽屉 -->
+  <div class="scrim" id="office-scrim"></div>
+  <aside class="drawer" id="office-drawer" role="dialog" aria-modal="true" aria-label="网点详情" aria-hidden="true">
+    <div class="drawer__head">
+      <div>
+        <span class="eyebrow" id="drawer-kicker">网点详情</span>
+        <h2 id="drawer-title" style="margin: 0 0 2px; font-size: 1.22rem">—</h2>
+        <div class="cell-sub" id="drawer-region"></div>
+      </div>
+      <button class="icon-btn" type="button" data-drawer-close aria-label="关闭">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6 6 18"></path>
+        </svg>
+      </button>
+    </div>
+    <div class="drawer__body" id="drawer-body"></div>
+    <div class="drawer__foot">
+      <button class="btn btn--quiet btn--sm" type="button" data-drawer-revert hidden>撤销本地改动</button>
+      <button class="btn btn--ghost btn--sm" type="button" data-drawer-close>关闭</button>
+      <button class="btn btn--primary btn--sm" type="button" data-drawer-edit>更新状态</button>
+    </div>
+  </aside>
+
+  <!-- 编辑弹窗 -->
+  <div class="modal" id="editor-modal" role="dialog" aria-modal="true" aria-labelledby="editor-title" hidden>
+    <div class="modal__panel">
+      <div class="modal__head">
+        <h2 id="editor-title">更新邮局状态</h2>
+        <button class="icon-btn" type="button" data-editor-close aria-label="关闭">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6 6 18"></path>
+          </svg>
+        </button>
+      </div>
+      <form id="editor-form" class="modal__body" novalidate>
+        <div class="stack">
+          <input type="hidden" name="id" />
+          <div class="field">
+            <label class="field__label" for="editor-name">网点名称 <span class="req">*</span></label>
+            <input class="input" id="editor-name" name="name" required maxlength="60" />
+          </div>
+          <div class="form-grid form-grid--3">
+            <div class="field">
+              <label class="field__label" for="editor-province">省级行政区 <span class="req">*</span></label>
+              <input class="input" id="editor-province" name="province" list="province-list" required />
+            </div>
+            <div class="field">
+              <label class="field__label" for="editor-city">市 / 州</label>
+              <input class="input" id="editor-city" name="city" />
+            </div>
+            <div class="field">
+              <label class="field__label" for="editor-county">区 / 县</label>
+              <input class="input" id="editor-county" name="county" />
+            </div>
+          </div>
+          <div class="form-grid form-grid--3">
+            <div class="field">
+              <label class="field__label" for="editor-status">状态 <span class="req">*</span></label>
+              <select class="select" id="editor-status" name="status" required>
+                {STATUS_ORDER.map((status) => <option value={status}>{status} · {statusMeta(status).desc}</option>)}
+              </select>
+            </div>
+            <div class="field">
+              <label class="field__label" for="editor-since">生效日期 <span class="req">*</span></label>
+              <input class="input" id="editor-since" name="since" type="date" required />
+            </div>
+            <div class="field">
+              <label class="field__label" for="editor-postcode">邮编</label>
+              <input class="input" id="editor-postcode" name="postcode" inputmode="numeric" maxlength="8" />
+            </div>
+          </div>
+          <div class="field">
+            <label class="field__label" for="editor-address">地址</label>
+            <input class="input" id="editor-address" name="address" maxlength="120" />
+          </div>
+          <div class="field">
+            <label class="field__label" for="editor-note">备注</label>
+            <textarea class="textarea" id="editor-note" name="note" rows="3" maxlength="300" placeholder="例如：装修中，预计 12 月复业；或 已并入 XX 支局"></textarea>
+            <span class="field__hint">会写进当前状态，并在历史里留一条记录。</span>
+          </div>
+          <div class="notice" style="font-size: 0.8rem">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M12 8h.01M11 12h1v4h1"></path>
+            </svg>
+            <span>保存后只写入本机浏览器。发布时用「导出数据」下载 JSON，替换仓库里的 <span class="mono">src/data/offices.json</span>。</span>
+          </div>
+        </div>
+      </form>
+      <div class="modal__foot">
+        <button class="btn btn--ghost btn--sm" type="button" data-editor-close>取消</button>
+        <button class="btn btn--primary btn--sm" type="submit" form="editor-form">保存改动</button>
+      </div>
+    </div>
+  </div>
+
+  <datalist id="province-list">
+    {provinces.map((province) => <option value={province}></option>)}
+  </datalist>
+
+  <!-- 本地改动 -->
+  <div class="modal" id="changes-modal" role="dialog" aria-modal="true" aria-labelledby="changes-title" hidden>
+    <div class="modal__panel">
+      <div class="modal__head">
+        <h2 id="changes-title">本地改动</h2>
+        <button class="icon-btn" type="button" data-changes-close aria-label="关闭">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6 6 18"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="modal__body">
+        <div id="changes-list" class="stack" style="gap: 8px"></div>
+        <div class="divider-label">导入 / 导出</div>
+        <div class="row">
+          <button class="btn btn--ghost btn--sm" type="button" data-export>导出 offices.json</button>
+          <button class="btn btn--ghost btn--sm" type="button" data-copy>复制 JSON</button>
+          <label class="btn btn--ghost btn--sm" style="cursor:pointer">
+            导入 JSON
+            <input type="file" accept="application/json,.json" id="import-file" hidden />
+          </label>
+          <button class="btn btn--quiet btn--sm" type="button" data-reset>清空本地改动</button>
+        </div>
+        <p class="small muted" style="margin-top: 12px">
+          导出的文件已经合并了本地改动，结构与本页数据源一致，可直接替换
+          <span class="mono">src/data/offices.json</span>。
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    import '../../scripts/office-board';
+  </script>
+</Base>

@@ -1,0 +1,5761 @@
+{
+  "snapshot": "2026-10-18",
+  "source": "postmark 参考库 · 中国邮政官网 / 国家邮政局备案系统",
+  "note": "抽样数据：每省保留带营业状态标注的网点、跨地市普通网点与已撤销 / 更名归档网点；完整网点库在 postmark 应用内。",
+  "updatedAt": "2026-10-18",
+  "offices": [
+    {
+      "id": "cn-1ba32de0",
+      "name": "东单邮政所",
+      "province": "北京市",
+      "city": "北京市",
+      "county": "东城区",
+      "postcode": "100005",
+      "address": "北京市东城区东单三条8-18号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-6675d9f4",
+      "name": "东方广场邮政所",
+      "province": "北京市",
+      "city": "北京市",
+      "county": "东城区",
+      "postcode": "100738",
+      "address": "北京市东城区东长安街1号东方广场W2B2-107",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-8a67776a",
+      "name": "东方银座邮政所",
+      "province": "北京市",
+      "city": "北京市",
+      "county": "东城区",
+      "postcode": "100027",
+      "address": "北京市东城区东外大街48号地下四层",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-8823eacc",
+      "name": "东四十条邮政所",
+      "province": "北京市",
+      "city": "北京市",
+      "county": "东城区",
+      "postcode": "100007",
+      "address": "北京市东城区东四十条甲28号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-d5425a4d",
+      "name": "东四邮政支局",
+      "province": "北京市",
+      "city": "北京市",
+      "county": "东城区",
+      "postcode": "100010",
+      "address": "北京市东城区朝内大街300号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-1ba76af5",
+      "name": "东直门邮政所",
+      "province": "北京市",
+      "city": "北京市",
+      "county": "东城区",
+      "postcode": "100028",
+      "address": "北京市东城区东直门北大街2号楼",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-7a552c9a",
+      "name": "东总布邮政所",
+      "province": "北京市",
+      "city": "北京市",
+      "county": "东城区",
+      "postcode": "100005",
+      "address": "北京市东城区东总布胡同19号前",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-9f6c22af",
+      "name": "老山东里邮政所",
+      "province": "北京市",
+      "city": "北京市",
+      "county": "石景山区",
+      "postcode": "100049",
+      "address": "北京市石景山区老山东里46栋首层",
+      "status": "更名",
+      "since": "2026-10-27",
+      "note": "旧名称，现用名称见当地网点",
+      "history": [
+        {
+          "date": "2026-10-27",
+          "status": "更名",
+          "note": "参考库归档：名称变化"
+        }
+      ]
+    },
+    {
+      "id": "cn-bb6f8ad4",
+      "name": "龙庆南路邮政所",
+      "province": "北京市",
+      "city": "北京市",
+      "county": "延庆区",
+      "postcode": "102100",
+      "address": "北京市延庆区延庆镇龙庆南路18号院1-8幢（办公楼一层9号）",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-9441c2b6",
+      "name": "荣海邮政所",
+      "province": "北京市",
+      "city": "北京市",
+      "county": "东城区",
+      "postcode": "100077",
+      "address": "北京市东城区永定门外大街甲101号百荣世贸商城二期1层SDF1139、SDF1140号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-d9528579",
+      "name": "杨家园邮政所",
+      "province": "北京市",
+      "city": "北京市",
+      "county": "丰台区",
+      "postcode": "100075",
+      "address": "北京市丰台区东铁匠营街道杨家园路14号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-c04880ae",
+      "name": "语言学院邮政所",
+      "province": "北京市",
+      "city": "北京市",
+      "county": "海淀区",
+      "postcode": "100083",
+      "address": "北京市海淀区学院路15号北京语言大学内",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-31c61dbb",
+      "name": "砖厂东路邮政所",
+      "province": "北京市",
+      "city": "北京市",
+      "county": "通州区",
+      "postcode": "101101",
+      "address": "北京市北京市通州区临河里街道砖厂南里社区砖厂南里23号楼1层106",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-99320f75",
+      "name": "丰年村邮政所",
+      "province": "天津市",
+      "city": "天津市",
+      "county": "东丽区",
+      "postcode": "300300",
+      "address": "天津市东丽区丰年村街丰安路",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-2b5788d4",
+      "name": "华明邮政所",
+      "province": "天津市",
+      "city": "天津市",
+      "county": "东丽区",
+      "postcode": "300300",
+      "address": "天津市东丽区华明街华明家园配套服务区",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-dd4d27d1",
+      "name": "华新邮政支局",
+      "province": "天津市",
+      "city": "天津市",
+      "county": "东丽区",
+      "postcode": "300399",
+      "address": "天津市东丽区华新街华七道名都花园五号楼底商279号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-934c8035",
+      "name": "军华园邮政所",
+      "province": "天津市",
+      "city": "天津市",
+      "county": "东丽区",
+      "postcode": "300301",
+      "address": "天津市东丽区军粮城街军粮城新市镇军华园商业首层1-2号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-2e2a1928",
+      "name": "军粮城邮政支局",
+      "province": "天津市",
+      "city": "天津市",
+      "county": "东丽区",
+      "postcode": "300301",
+      "address": "天津市东丽区军粮城街军粮城大街178号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-1cc6a514",
+      "name": "凭澜苑邮政所",
+      "province": "天津市",
+      "city": "天津市",
+      "county": "东丽区",
+      "postcode": "300309",
+      "address": "天津市东丽区东丽湖街道凭澜苑小区25号楼",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-5aa5dd22",
+      "name": "中国民航大学邮政所",
+      "province": "天津市",
+      "city": "天津市",
+      "county": "东丽区",
+      "postcode": "300300",
+      "address": "天津市东丽区新立街驯海路中国民航大学正门旁",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-8e8c958d",
+      "name": "白庙子邮政所",
+      "province": "河北省",
+      "city": "唐山市",
+      "county": "迁西县",
+      "postcode": "064300",
+      "address": "河北省唐山市迁西县白庙子镇白庙子村",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-3b10a8db",
+      "name": "东环路邮政支局",
+      "province": "河北省",
+      "city": "廊坊市",
+      "county": "三河市",
+      "postcode": "065299",
+      "address": "河北省廊坊市三河市育才路68号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-66bb7e05",
+      "name": "东田庄邮政所",
+      "province": "河北省",
+      "city": "唐山市",
+      "county": "丰南区",
+      "postcode": "063308",
+      "address": "河北省唐山市丰南区东田庄乡东田庄村",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-0df5afe7",
+      "name": "东汪邮政支局",
+      "province": "河北省",
+      "city": "邢台市",
+      "county": "襄都区",
+      "postcode": "054001",
+      "address": "河北省邢台市襄都区东汪镇东小汪村东",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-5b4b43b9",
+      "name": "东墟邮政所",
+      "province": "河北省",
+      "city": "保定市",
+      "county": "博野县",
+      "postcode": "071399",
+      "address": "河北省保定市博野县东墟镇东墟村",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-4f978e72",
+      "name": "辉耀邮政所",
+      "province": "河北省",
+      "city": "张家口市",
+      "county": "涿鹿县",
+      "postcode": "075621",
+      "address": "河北省张家口市涿鹿县辉耀镇辉耀镇辉耀村",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-b70bfe49",
+      "name": "京榆大街邮政支局",
+      "province": "河北省",
+      "city": "廊坊市",
+      "county": "三河市",
+      "postcode": "065201",
+      "address": "河北省廊坊市三河市燕郊京榆大街291",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-8c78a6cf",
+      "name": "万全城邮政支局",
+      "province": "河北省",
+      "city": "张家口市",
+      "county": "万全区",
+      "postcode": "076261",
+      "address": "河北省张家口市万全区万全镇富康苑小区7号楼底商",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-0e7786a4",
+      "name": "万胜永邮政所",
+      "province": "河北省",
+      "city": "承德市",
+      "county": "丰宁满族自治县",
+      "postcode": "068359",
+      "address": "河北省承德市丰宁满族自治县万胜永乡万胜永村",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-c261d05a",
+      "name": "喧哗街邮政支局",
+      "province": "河北省",
+      "city": "承德市",
+      "county": "平泉市",
+      "postcode": "067500",
+      "address": "河北省承德市平泉市平泉镇喧哗街水泉对面邮政营业厅",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-c339b754",
+      "name": "于桥邮政所",
+      "province": "河北省",
+      "city": "沧州市",
+      "county": "东光县",
+      "postcode": "061603",
+      "address": "东光县于桥乡于桥村",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-898fac8d",
+      "name": "玉城大街邮政支局",
+      "province": "河北省",
+      "city": "石家庄市",
+      "county": "行唐县",
+      "postcode": "050600",
+      "address": "河北省石家庄市行唐县龙州镇玉城西大街2号",
+      "status": "更名",
+      "since": "2026-10-18",
+      "note": "旧名称，现用名称见当地网点",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "更名",
+          "note": "参考库归档：名称变化"
+        }
+      ]
+    },
+    {
+      "id": "cn-eb857fcd",
+      "name": "张家口堡邮政所",
+      "province": "河北省",
+      "city": "石家庄市",
+      "county": "桥西区",
+      "postcode": "075000",
+      "address": "河北省张家口市桥西区堡子里街道鼓楼西社区堡子里",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-45ff3488",
+      "name": "东大街邮政支局",
+      "province": "山西省",
+      "city": "临汾市",
+      "county": "尧都区",
+      "postcode": "041003",
+      "address": "山西省临汾市尧都区东大街124号",
+      "status": "更名",
+      "since": "2026-11-11",
+      "note": "旧名称，现用名称见当地网点",
+      "history": [
+        {
+          "date": "2026-11-11",
+          "status": "更名",
+          "note": "参考库归档：名称变化"
+        }
+      ]
+    },
+    {
+      "id": "cn-913b15bf",
+      "name": "东冶邮政支局",
+      "province": "山西省",
+      "city": "忻州市",
+      "county": "五台县",
+      "postcode": "035503",
+      "address": "山西省忻州市五台县东冶镇西街",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-0475253d",
+      "name": "凤凰山邮政支局",
+      "province": "山西省",
+      "city": "晋城市",
+      "county": "晋城市",
+      "postcode": "048007",
+      "address": "山西省晋城市城区北石店镇凤凰山矿",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-09e9f353",
+      "name": "光华邮政支局",
+      "province": "山西省",
+      "city": "临汾市",
+      "county": "乡宁县",
+      "postcode": "042106",
+      "address": "山西省临汾市乡宁县光华镇光华村66号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-a39b35f0",
+      "name": "韩阳邮政所",
+      "province": "山西省",
+      "city": "运城市",
+      "county": "永济市",
+      "postcode": "044511",
+      "address": "山西省运城市永济市韩阳镇平风线韩阳街广场",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-1478efe8",
+      "name": "红星西街邮政支局",
+      "province": "山西省",
+      "city": "晋城市",
+      "county": "晋城市",
+      "postcode": "048026",
+      "address": "山西省晋城市城区红星西街1356号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-11a56163",
+      "name": "老城邮政所",
+      "province": "山西省",
+      "city": "运城市",
+      "county": "平陆县",
+      "postcode": "044308",
+      "address": "山西省运城市平陆县老城街1号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-0533120e",
+      "name": "蒲掌邮政所",
+      "province": "山西省",
+      "city": "运城市",
+      "county": "垣曲县",
+      "postcode": "043712",
+      "address": "山西省运城市垣曲县蒲掌乡蒲掌村",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-af63c31a",
+      "name": "铜锣湾邮政所",
+      "province": "山西省",
+      "city": "太原市",
+      "county": "迎泽区",
+      "postcode": "030002",
+      "address": "山西省太原市迎泽区大濮府17号北数第二间房",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-6f797f8f",
+      "name": "下枣林邮政所",
+      "province": "山西省",
+      "city": "吕梁市",
+      "county": "中阳县",
+      "postcode": "033499",
+      "address": "山西省吕梁市中阳县下枣林乡",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-59e91693",
+      "name": "义安邮政支局",
+      "province": "山西省",
+      "city": "晋中市",
+      "county": "介休市",
+      "postcode": "032002",
+      "address": "山西省晋中市介休市义安镇义安村",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-46deb5a8",
+      "name": "义井邮政支局",
+      "province": "山西省",
+      "city": "太原市",
+      "county": "万柏林区",
+      "postcode": "030021",
+      "address": "山西省太原市万柏林区义井东街81号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-35705d53",
+      "name": "云冈矿邮政所",
+      "province": "山西省",
+      "city": "大同市",
+      "county": "云冈区",
+      "postcode": "037017",
+      "address": "山西省大同市云冈区云冈矿",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-53cfb54d",
+      "name": "东环路邮政支局",
+      "province": "内蒙古自治区",
+      "city": "乌兰察布市",
+      "county": "凉城县",
+      "postcode": "013750",
+      "address": "内蒙古自治区乌兰察布市凉城县鸿茅镇新体路",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-34132b22",
+      "name": "东环路邮政支局",
+      "province": "内蒙古自治区",
+      "city": "巴彦淖尔市",
+      "county": "临河区",
+      "postcode": "015000",
+      "address": "内蒙古自治区巴彦淖尔市临河区新华东街路A1#1A1号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-b4d4ff19",
+      "name": "东门邮政支局",
+      "province": "内蒙古自治区",
+      "city": "巴彦淖尔市",
+      "county": "乌拉特前旗",
+      "postcode": "014499",
+      "address": "内蒙古自治区巴彦淖尔市乌拉特前旗桥南",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-b6d7490f",
+      "name": "东脑包大街邮政支局",
+      "province": "内蒙古自治区",
+      "city": "包头市",
+      "county": "东河区",
+      "postcode": "014040",
+      "address": "内蒙古自治区包头市东河区北梁新区惠民新城D141号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-e1118cab",
+      "name": "多伦大街邮政支局",
+      "province": "内蒙古自治区",
+      "city": "锡林郭勒盟",
+      "county": "多伦县",
+      "postcode": "027300",
+      "address": "内蒙古自治区锡林郭勒盟多伦多伦大街",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-8219841a",
+      "name": "公喇嘛邮政支局",
+      "province": "内蒙古自治区",
+      "city": "呼和浩特市",
+      "county": "和林格尔县",
+      "postcode": "011518",
+      "address": "呼和浩特市和林县盛乐园区公喇嘛村",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-cd54a55a",
+      "name": "煤矿邮政所",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "county": "鄂伦春自治旗",
+      "postcode": "165457",
+      "address": "内蒙古自治区呼伦贝尔市鄂伦春自治旗大杨树镇煤矿华夏街1号",
+      "status": "已撤销",
+      "since": "2026-11-11",
+      "note": "已从当前参考库转入历史归档",
+      "history": [
+        {
+          "date": "2026-11-11",
+          "status": "已撤销",
+          "note": "参考库归档：撤销"
+        }
+      ]
+    },
+    {
+      "id": "cn-4ddf94a3",
+      "name": "三道坎邮政支局",
+      "province": "内蒙古自治区",
+      "city": "乌海市",
+      "county": "乌达区",
+      "postcode": "016041",
+      "address": "内蒙古自治区乌海市乌达区三道坎",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-e4806624",
+      "name": "三义泉邮政所",
+      "province": "内蒙古自治区",
+      "city": "乌兰察布市",
+      "county": "丰镇市",
+      "postcode": "012118",
+      "address": "内蒙古自治区乌兰察布市丰镇市三义泉镇席麻滩村",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-29d94b54",
+      "name": "西苑邮政支局",
+      "province": "内蒙古自治区",
+      "city": "鄂尔多斯市",
+      "county": "达拉特旗",
+      "postcode": "014300",
+      "address": "内蒙古自治区鄂尔多斯市达拉特旗树林召镇西苑邮政家属楼底店",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-cc8fb8c5",
+      "name": "小黑河邮政所",
+      "province": "内蒙古自治区",
+      "city": "呼和浩特市",
+      "county": "赛罕区",
+      "postcode": "010070",
+      "address": "内蒙古自治区呼和浩特市玉泉区滨河北路水语青城底商",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-ab0e04b2",
+      "name": "义勒力特邮政所",
+      "province": "内蒙古自治区",
+      "city": "兴安盟",
+      "county": "乌兰浩特市",
+      "postcode": "137499",
+      "address": "内蒙古自治区兴安盟乌兰浩特市义勒力特1",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-ccfa6996",
+      "name": "迎宾东路邮政支局",
+      "province": "内蒙古自治区",
+      "city": "乌兰察布市",
+      "county": "卓资县",
+      "postcode": "012300",
+      "address": "内蒙古自治区乌兰察布市卓资县迎宾东路",
+      "status": "更名",
+      "since": "2026-11-08",
+      "note": "旧名称，现用名称见当地网点",
+      "history": [
+        {
+          "date": "2026-11-08",
+          "status": "更名",
+          "note": "参考库归档：名称变化"
+        }
+      ]
+    },
+    {
+      "id": "cn-ce6d4c9e",
+      "name": "中和邮政所",
+      "province": "内蒙古自治区",
+      "city": "呼伦贝尔市",
+      "county": "扎兰屯市",
+      "postcode": "162663",
+      "address": "中和镇",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-015aae9f",
+      "name": "大工软院邮政所",
+      "province": "辽宁省",
+      "city": "大连市",
+      "county": "金州区",
+      "postcode": "116621",
+      "address": "辽宁省大连市金州区经济技术开发区福安街19-14号1层",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-d3a660fb",
+      "name": "电厂邮政所",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "county": "龙城区",
+      "postcode": "122008",
+      "address": "辽宁省朝阳市龙城马山马山",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-c8b781bb",
+      "name": "东尖山邮政支局",
+      "province": "辽宁省",
+      "city": "丹东市",
+      "county": "东港市",
+      "postcode": "118317",
+      "address": "辽宁省丹东市东港市长山镇东尖山村围里堡115号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-3aa5d4ed",
+      "name": "东平湖街邮政支局",
+      "province": "辽宁省",
+      "city": "沈阳市",
+      "county": "于洪区",
+      "postcode": "110141",
+      "address": "辽宁省沈阳市于洪区东平湖街15号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-497f2522",
+      "name": "感王中街邮政支局",
+      "province": "辽宁省",
+      "city": "鞍山市",
+      "county": "海城市",
+      "postcode": "114221",
+      "address": "辽宁省鞍山市海城市感王镇税务住宅楼一层三间",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-e0313801",
+      "name": "古城邮政支局",
+      "province": "辽宁省",
+      "city": "葫芦岛市",
+      "county": "兴城市",
+      "postcode": "125101",
+      "address": "辽宁省葫芦岛市兴城市城东街道河东路206-9号B室",
+      "status": "更名",
+      "since": "2026-11-28",
+      "note": "旧名称，现用名称见当地网点",
+      "history": [
+        {
+          "date": "2026-11-28",
+          "status": "更名",
+          "note": "参考库归档：名称变化"
+        }
+      ]
+    },
+    {
+      "id": "cn-90b9dca5",
+      "name": "救兵镇邮政支局",
+      "province": "辽宁省",
+      "city": "抚顺市",
+      "county": "抚顺县",
+      "postcode": "113115",
+      "address": "辽宁省抚顺市抚顺县救兵乡小东村",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-957e580a",
+      "name": "三八广场邮政所",
+      "province": "辽宁省",
+      "city": "大连市",
+      "county": "中山区",
+      "postcode": "116001",
+      "address": "辽宁省大连市中山区海军广场街道朝阳街14号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-0c60095f",
+      "name": "上哈达邮政支局",
+      "province": "辽宁省",
+      "city": "抚顺市",
+      "county": "东洲区",
+      "postcode": "113105",
+      "address": "辽宁省抚顺市东洲区抚东街六四0九厂内",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-dec7b8ef",
+      "name": "万元店邮政支局",
+      "province": "辽宁省",
+      "city": "朝阳市",
+      "county": "凌源市",
+      "postcode": "122502",
+      "address": "辽宁省朝阳市凌源市万元店镇供销综合楼1号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-3e0a5186",
+      "name": "下马塘邮政支局",
+      "province": "辽宁省",
+      "city": "本溪市",
+      "county": "南芬区",
+      "postcode": "117015",
+      "address": "辽宁省本溪市南芬区下马塘街道下马塘河东街",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-f4055a6d",
+      "name": "中街邮政支局",
+      "province": "辽宁省",
+      "city": "盘锦市",
+      "county": "兴隆台区",
+      "postcode": "124010",
+      "address": "辽宁省盘锦市兴隆台区创新街道商西社区石油大街144号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-d23a8b92",
+      "name": "中心邮政支局",
+      "province": "辽宁省",
+      "city": "鞍山市",
+      "county": "铁东区",
+      "postcode": "114007",
+      "address": "辽宁省鞍山市铁东区长甸街道正兴社区平安街43号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-8cf8d224",
+      "name": "东城邮政支局",
+      "province": "吉林省",
+      "city": "延边朝鲜族自治州",
+      "county": "和龙市",
+      "postcode": "133501",
+      "address": "和龙市东成镇东风街",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-00860aa0",
+      "name": "吉明邮政支局",
+      "province": "吉林省",
+      "city": "延边朝鲜族自治州",
+      "county": "龙井市",
+      "postcode": "133405",
+      "address": "吉林省延边朝鲜族自治州龙井市智新镇工农村龙井人家1号楼2号门市",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-a59839f4",
+      "name": "两家子邮政支局",
+      "province": "吉林省",
+      "city": "白城市",
+      "county": "大安市",
+      "postcode": "131301",
+      "address": "两家子镇卫生院对面",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-b793898c",
+      "name": "三道邮政支局",
+      "province": "吉林省",
+      "city": "四平市",
+      "county": "伊通满族自治县",
+      "postcode": "130714",
+      "address": "吉林省伊通县三道乡",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-4c80bf03",
+      "name": "三公里邮政支局",
+      "province": "吉林省",
+      "city": "白山市",
+      "county": "临江市",
+      "postcode": "134613",
+      "address": "吉林省白山市临江市森工街北山一路17号临江三公里邮政局",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-1f6aa496",
+      "name": "三合邮政支局",
+      "province": "吉林省",
+      "city": "辽源市",
+      "county": "东丰县",
+      "postcode": "136316",
+      "address": "吉林省辽源市东丰县三合乡永安村二组",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-baf69d6b",
+      "name": "社里邮政支局",
+      "province": "吉林省",
+      "city": "松原市",
+      "county": "宁江区",
+      "postcode": "131205",
+      "address": "吉林省松原市宁江区松原市宁江区哈达山镇社里村吉林省松原市宁江区哈达山镇社里村",
+      "status": "更名",
+      "since": "2026-10-18",
+      "note": "旧名称，现用名称见当地网点",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "更名",
+          "note": "参考库归档：名称变化"
+        }
+      ]
+    },
+    {
+      "id": "cn-05b1c081",
+      "name": "水泥厂邮政支局",
+      "province": "吉林省",
+      "city": "长春市",
+      "county": "双阳区",
+      "postcode": "130617",
+      "address": "吉林省长春市双阳区山河镇羊圈村水泥厂厂区",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-57f14ff5",
+      "name": "严字乡邮政支局",
+      "province": "吉林省",
+      "city": "松原市",
+      "county": "乾安县",
+      "postcode": "131405",
+      "address": "松原市乾安县严字乡",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-72f1024e",
+      "name": "中海邮政支局",
+      "province": "吉林省",
+      "city": "吉林市",
+      "county": "丰满区",
+      "postcode": "132022",
+      "address": "吉林省吉林市丰满区中海国际社区G期G1号楼1层1号、2号网点",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-f12179e1",
+      "name": "德祥邮政支局",
+      "province": "黑龙江省",
+      "city": "鹤岗市",
+      "county": "向阳区",
+      "postcode": "154003",
+      "address": "佳木斯市德祥街二院北侧",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-31b1d711",
+      "name": "东建邮政所",
+      "province": "黑龙江省",
+      "city": "双鸭山市",
+      "county": "友谊县",
+      "postcode": "155804",
+      "address": "双鸭山市友谊县东建乡",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-87dcb625",
+      "name": "二河邮政所",
+      "province": "黑龙江省",
+      "city": "哈尔滨市",
+      "county": "五常市",
+      "postcode": "150204",
+      "address": "黑龙江省哈尔滨市五常市二河乡",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-27200944",
+      "name": "黑大学生城邮政所",
+      "province": "黑龙江省",
+      "city": "哈尔滨市",
+      "county": "南岗区",
+      "postcode": "150080",
+      "address": "黑龙江省哈尔滨市南岗区学府路74号黑龙江大学A区",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-184e3367",
+      "name": "佳东邮政支局",
+      "province": "黑龙江省",
+      "city": "佳木斯市",
+      "county": "东风区",
+      "postcode": "154005",
+      "address": "佳木斯市光复路493号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-c7d6f360",
+      "name": "丽雪邮政支局",
+      "province": "黑龙江省",
+      "city": "大兴安岭地区",
+      "county": "加格达奇区",
+      "postcode": "165099",
+      "address": "黑龙江省大兴安岭加格达奇区光辉路130号生态家园17号商服14-15",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-54e6ab45",
+      "name": "三间房邮政支局",
+      "province": "黑龙江省",
+      "city": "齐齐哈尔市",
+      "county": "昂昂溪区",
+      "postcode": "161031",
+      "address": "齐齐哈尔市昂昂溪区庆华家园小区21号楼1层15室",
+      "status": "更名",
+      "since": "2026-10-18",
+      "note": "旧名称，现用名称见当地网点",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "更名",
+          "note": "参考库归档：名称变化"
+        }
+      ]
+    },
+    {
+      "id": "cn-f6d58da9",
+      "name": "倭肯邮政支局",
+      "province": "黑龙江省",
+      "city": "七台河市",
+      "county": "勃利县",
+      "postcode": "154511",
+      "address": "黑龙江省七台河市勃利县倭肯镇东村",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-15f6959b",
+      "name": "五营邮政支局",
+      "province": "黑龙江省",
+      "city": "伊春市",
+      "county": "丰林县",
+      "postcode": "153033",
+      "address": "黑龙江省伊春市丰林县五营镇中心大街",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-c353e502",
+      "name": "先锋路邮政支局",
+      "province": "黑龙江省",
+      "city": "哈尔滨市",
+      "county": "南岗区",
+      "postcode": "150008",
+      "address": "黑龙江省哈尔滨市南岗区先锋路386号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-d675dacd",
+      "name": "宣德街邮政支局",
+      "province": "黑龙江省",
+      "city": "哈尔滨市",
+      "county": "南岗区",
+      "postcode": "150008",
+      "address": "黑龙江省哈尔滨市南岗区革新街32号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-61a57e0f",
+      "name": "医大邮政所",
+      "province": "黑龙江省",
+      "city": "大庆市",
+      "county": "萨尔图区",
+      "postcode": "163319",
+      "address": "黑龙江省大庆市龙凤区新阳路39号哈医大大庆校区商服",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-8b789a8d",
+      "name": "丰庄邮政支局",
+      "province": "上海市",
+      "city": "上海市",
+      "county": "嘉定区",
+      "postcode": "201824",
+      "address": "上海市嘉定区真新街道丰庄路333号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-36417c93",
+      "name": "复兴中路邮政所",
+      "province": "上海市",
+      "city": "上海市",
+      "county": "徐汇区",
+      "postcode": "200031",
+      "address": "上海市徐汇区复兴中路1246号",
+      "status": "已撤销",
+      "since": "2026-12-11",
+      "note": "已从当前参考库转入历史归档",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "status": "已撤销",
+          "note": "参考库归档：撤销"
+        }
+      ]
+    },
+    {
+      "id": "cn-1107b48c",
+      "name": "华亭邮政支局",
+      "province": "上海市",
+      "city": "上海市",
+      "county": "嘉定区",
+      "postcode": "201811",
+      "address": "上海市嘉定区华亭镇浏翔公路7205号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-1ba2b314",
+      "name": "涞寅路邮政所",
+      "province": "上海市",
+      "city": "上海市",
+      "county": "松江区",
+      "postcode": "201615",
+      "address": "上海市松江区九亭镇涞寅路16号",
+      "status": "已撤销",
+      "since": "2026-10-25",
+      "note": "已从当前参考库转入历史归档",
+      "history": [
+        {
+          "date": "2026-10-25",
+          "status": "已撤销",
+          "note": "参考库归档：撤销"
+        }
+      ]
+    },
+    {
+      "id": "cn-cf885883",
+      "name": "南翔邮政支局",
+      "province": "上海市",
+      "city": "上海市",
+      "county": "嘉定区",
+      "postcode": "201802",
+      "address": "上海市嘉定区南翔镇解放街34号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-2ece03f0",
+      "name": "上大邮政所",
+      "province": "上海市",
+      "city": "上海市",
+      "county": "嘉定区",
+      "postcode": "201899",
+      "address": "上海市嘉定区梅园路2号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-48d96d8a",
+      "name": "唐行邮政支局",
+      "province": "上海市",
+      "city": "上海市",
+      "county": "嘉定区",
+      "postcode": "201816",
+      "address": "上海市嘉定区嘉行公路3208号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-751f4b92",
+      "name": "同济大学嘉定校区邮政所",
+      "province": "上海市",
+      "city": "上海市",
+      "county": "嘉定区",
+      "postcode": "201804",
+      "address": "上海市嘉定区嘉松北路6128号S111号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-764db066",
+      "name": "叶城路邮政支局",
+      "province": "上海市",
+      "city": "上海市",
+      "county": "嘉定区",
+      "postcode": "201821",
+      "address": "上海市嘉定区嘉定工业区福海路258号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-7d991145",
+      "name": "丁山邮政支局",
+      "province": "江苏省",
+      "city": "无锡市",
+      "county": "宜兴市",
+      "postcode": "214221",
+      "address": "江苏省无锡市宜兴市丁蜀镇公园西路（人民饭店对面）",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-844c0809",
+      "name": "东沟邮政支局",
+      "province": "江苏省",
+      "city": "南京市",
+      "county": "六合区",
+      "postcode": "211514",
+      "address": "江苏省南京市六合区龙袍街道东沟社区新大街14号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-8019ce96",
+      "name": "东关邮政支局",
+      "province": "江苏省",
+      "city": "徐州市",
+      "county": "丰县",
+      "postcode": "221799",
+      "address": "江苏省徐州市丰县解放东路东关社区",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-f776a7dc",
+      "name": "东门邮政支局",
+      "province": "江苏省",
+      "city": "扬州市",
+      "county": "仪征市",
+      "postcode": "211499",
+      "address": "江苏省扬州市仪征市真州镇东园南路186-6号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-bae908ed",
+      "name": "福园路邮政支局",
+      "province": "江苏省",
+      "city": "南京市",
+      "county": "雨花台区",
+      "postcode": "210012",
+      "address": "江苏省南京市雨花台区铁心桥街道福园路7-18号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-74f22089",
+      "name": "黄河新村邮政支局",
+      "province": "江苏省",
+      "city": "徐州市",
+      "county": "泉山区",
+      "postcode": "221002",
+      "address": "江苏省徐州市泉山区和平街道黄河新村综合楼一楼",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-1ba342f4",
+      "name": "南大分校邮政支局",
+      "province": "江苏省",
+      "city": "南京市",
+      "county": "浦口区",
+      "postcode": "210032",
+      "address": "江苏省南京市浦口区学府路8号南京大学金陵学院",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-0b7cdb61",
+      "name": "三河口邮政支局",
+      "province": "江苏省",
+      "city": "常州市",
+      "county": "天宁区",
+      "postcode": "213115",
+      "address": "江苏省常州市天宁区郑陆镇常河路98号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-72baa4f7",
+      "name": "三棵树邮政支局",
+      "province": "江苏省",
+      "city": "宿迁市",
+      "county": "宿城区",
+      "postcode": "223802",
+      "address": "江苏省宿迁市宿城区三树乡和谐家园小区第三栋5-9门面",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-6464eeb6",
+      "name": "苏锦邮政支局",
+      "province": "江苏省",
+      "city": "苏州市",
+      "county": "姑苏区",
+      "postcode": "215031",
+      "address": "江苏省苏州市姑苏区苏锦街道创新路68号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-d9d1278b",
+      "name": "卧牛邮政支局",
+      "province": "江苏省",
+      "city": "徐州市",
+      "county": "泉山区",
+      "postcode": "221151",
+      "address": "江苏省徐州市泉山区火花街道新淮海西路延长段雨润市场C3区-8号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-0a54d557",
+      "name": "永兴邮政支局",
+      "province": "江苏省",
+      "city": "南通市",
+      "county": "南通市",
+      "postcode": "226005",
+      "address": "江苏省南通市崇川区永兴街道永扬路69号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-3f2f25f9",
+      "name": "白沙邮政所",
+      "province": "浙江省",
+      "city": "舟山市",
+      "county": "普陀区",
+      "postcode": "316113",
+      "address": "浙江省舟山市普陀区沈家门街道渔市大街114号",
+      "status": "更名",
+      "since": "2026-10-18",
+      "note": "旧名称，现用名称见当地网点",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "更名",
+          "note": "参考库归档：名称变化"
+        }
+      ]
+    },
+    {
+      "id": "cn-e54674ba",
+      "name": "丁桥邮政支局",
+      "province": "浙江省",
+      "city": "杭州市",
+      "county": "上城区",
+      "postcode": "310021",
+      "address": "杭州市丁群路554-560号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-fae71375",
+      "name": "高河塘邮政所",
+      "province": "浙江省",
+      "city": "宁波市",
+      "county": "北仑区",
+      "postcode": "315801",
+      "address": "浙江省宁波市北仑区小港街道小浃江中路273-279号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-5a44e5ae",
+      "name": "横沿邮政所",
+      "province": "浙江省",
+      "city": "杭州市",
+      "county": "淳安县",
+      "postcode": "311721",
+      "address": "淳安县汾口镇横沿村",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-b50b36e2",
+      "name": "九莲邮政所",
+      "province": "浙江省",
+      "city": "杭州市",
+      "county": "西湖区",
+      "postcode": "310012",
+      "address": "浙江杭州市九莲新村3幢12",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-2767385a",
+      "name": "七星邮政所",
+      "province": "浙江省",
+      "city": "嘉兴市",
+      "county": "南湖区",
+      "postcode": "314002",
+      "address": "嘉兴市七星镇兴民路544-550号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-3a3f4a75",
+      "name": "千金邮政所",
+      "province": "浙江省",
+      "city": "湖州市",
+      "county": "南浔区",
+      "postcode": "313016",
+      "address": "浙江省湖州市南浔区千金镇向阳路商住楼",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-c1ba1e55",
+      "name": "三市邮政所",
+      "province": "浙江省",
+      "city": "宁波市",
+      "county": "海曙区",
+      "postcode": "315010",
+      "address": "浙江省宁波市海曙区南门街道三市路228弄15号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-0cded97e",
+      "name": "亭旁邮政支局",
+      "province": "浙江省",
+      "city": "台州市",
+      "county": "三门县",
+      "postcode": "317103",
+      "address": "浙江省三门县亭旁镇宁和路116号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-503fb7ff",
+      "name": "仙溪邮政所",
+      "province": "浙江省",
+      "city": "温州市",
+      "county": "乐清市",
+      "postcode": "325616",
+      "address": "浙江省温州市乐清市仙溪镇下北阁村邮政巷1号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-011e22b7",
+      "name": "丈亭邮政支局",
+      "province": "浙江省",
+      "city": "宁波市",
+      "county": "余姚市",
+      "postcode": "315410",
+      "address": "浙江省宁波市余姚市丈亭镇新民中路105号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-523ca1e4",
+      "name": "中山邮政支局",
+      "province": "浙江省",
+      "city": "丽水市",
+      "county": "云和县",
+      "postcode": "323699",
+      "address": "浙江省云和县府前路8号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-4b593524",
+      "name": "北杨寨邮政所",
+      "province": "安徽省",
+      "city": "宿州市",
+      "county": "埇桥区",
+      "postcode": "234001",
+      "address": "安徽省宿州市埇桥区北杨寨街",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-29c8e529",
+      "name": "东流邮政支局",
+      "province": "安徽省",
+      "city": "池州市",
+      "county": "东至县",
+      "postcode": "247230",
+      "address": "安徽省池州市东至县东流镇长江路115号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-6a4c0e5e",
+      "name": "琥珀山庄邮政所",
+      "province": "安徽省",
+      "city": "合肥市",
+      "county": "庐阳区",
+      "postcode": "230061",
+      "address": "合肥市琥珀山南村5栋",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-4f5ddbfc",
+      "name": "淮河北路邮政所",
+      "province": "安徽省",
+      "city": "铜陵市",
+      "county": "铜官区",
+      "postcode": "244099",
+      "address": "安徽省铜陵市铜官区淮河大道北段175号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-3670cbad",
+      "name": "甲路邮政支局",
+      "province": "安徽省",
+      "city": "宣城市",
+      "county": "宁国市",
+      "postcode": "242362",
+      "address": "安徽省宣城市宁国市甲路镇甲路街112号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-dbcacbfe",
+      "name": "开发区邮政所",
+      "province": "安徽省",
+      "city": "安庆市",
+      "county": "宜秀区",
+      "postcode": "246001",
+      "address": "安庆市回祥小区3号楼9号门面",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-ff192a1d",
+      "name": "轻机厂邮政所",
+      "province": "安徽省",
+      "city": "合肥市",
+      "county": "蜀山区",
+      "postcode": "230031",
+      "address": "合肥市潜山路287号邮储银行100米内",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-177b6cda",
+      "name": "人民东路邮政所",
+      "province": "安徽省",
+      "city": "安庆市",
+      "county": "大观区",
+      "postcode": "246003",
+      "address": "安徽省安庆市迎江区华中路街道人民路迎江府10栋1层11室",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-3397bdbe",
+      "name": "三联学院邮政所",
+      "province": "安徽省",
+      "city": "合肥市",
+      "county": "包河区",
+      "postcode": "231299",
+      "address": "合肥市经开区金寨南路与汤口路交口华商广场A座",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-b5602f50",
+      "name": "师院邮政支局",
+      "province": "安徽省",
+      "city": "阜阳市",
+      "county": "颍州区",
+      "postcode": "236041",
+      "address": "安徽省阜阳市颍州区清河街道办事处清河东路741号阜阳师范大学清河校区",
+      "status": "更名",
+      "since": "2026-10-18",
+      "note": "旧名称，现用名称见当地网点",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "更名",
+          "note": "参考库归档：名称变化"
+        }
+      ]
+    },
+    {
+      "id": "cn-7eef7556",
+      "name": "嵩寮岩路邮政所",
+      "province": "安徽省",
+      "city": "六安市",
+      "county": "六安市",
+      "postcode": "237005",
+      "address": "安徽省六安市裕安区西市街道嵩寮岩路与落水桥巷交叉口南10米",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-7b70b3ea",
+      "name": "万家邮政所",
+      "province": "安徽省",
+      "city": "宣城市",
+      "county": "宁国市",
+      "postcode": "242342",
+      "address": "安徽省宣城市宁国市万家乡万家街道到底拐角下坡处",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-82d5cc10",
+      "name": "中疃邮政支局",
+      "province": "安徽省",
+      "city": "亳州市",
+      "county": "利辛县",
+      "postcode": "236734",
+      "address": "中疃镇中心街",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-975bf6f3",
+      "name": "东海大街邮政支局",
+      "province": "福建省",
+      "city": "泉州市",
+      "county": "丰泽区",
+      "postcode": "362018",
+      "address": "福建省泉州市丰泽区东海街道东海大街481号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-477c82ea",
+      "name": "华桥邮政支局",
+      "province": "福建省",
+      "city": "南平市",
+      "county": "光泽县",
+      "postcode": "354103",
+      "address": "福建省南平市光泽县华桥乡华桥村华桥264-2号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-dbe0992b",
+      "name": "六一四路邮政支局",
+      "province": "福建省",
+      "city": "宁德市",
+      "county": "古田县",
+      "postcode": "352299",
+      "address": "福建省宁德市古田县城西街道城西路136-37号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-1e68ffbc",
+      "name": "南区邮政支局",
+      "province": "福建省",
+      "city": "三明市",
+      "county": "永安市",
+      "postcode": "366099",
+      "address": "福建省三明市永安市含笑大道1846号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-5b3660d3",
+      "name": "前楼邮政所",
+      "province": "福建省",
+      "city": "漳州市",
+      "county": "东山县",
+      "postcode": "363499",
+      "address": "福建省漳州市东山县前楼镇前楼村565号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-4d99cabe",
+      "name": "三钢邮政支局",
+      "province": "福建省",
+      "city": "三明市",
+      "county": "三元区",
+      "postcode": "365099",
+      "address": "福建省三明市三元区列西街道青山社区青山大道12-2号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-380b6b6e",
+      "name": "上三路邮政所",
+      "province": "福建省",
+      "city": "福州市",
+      "county": "仓山区",
+      "postcode": "350007",
+      "address": "福建省福州市仓山区上三路113-12号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-f381e09f",
+      "name": "濉溪邮政支局",
+      "province": "福建省",
+      "city": "三明市",
+      "county": "建宁县",
+      "postcode": "354599",
+      "address": "福建省三明市建宁县濉溪镇水南社区荷花东路亿兴大厦5号114-116号",
+      "status": "更名",
+      "since": "2026-10-22",
+      "note": "旧名称，现用名称见当地网点",
+      "history": [
+        {
+          "date": "2026-10-22",
+          "status": "更名",
+          "note": "参考库归档：名称变化"
+        }
+      ]
+    },
+    {
+      "id": "cn-e7f38c4d",
+      "name": "五显邮政支局",
+      "province": "福建省",
+      "city": "厦门市",
+      "county": "同安区",
+      "postcode": "361112",
+      "address": "福建省厦门市同安区五显镇五显中路286-109号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-6e6fe8e3",
+      "name": "翔城邮政支局",
+      "province": "福建省",
+      "city": "厦门市",
+      "county": "翔安区",
+      "postcode": "361102",
+      "address": "福建省厦门市翔安区鼓锣二里31-141号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-75856c30",
+      "name": "小高炉邮政支局",
+      "province": "福建省",
+      "city": "三明市",
+      "county": "三元区",
+      "postcode": "365099",
+      "address": "福建省三明市三元区龙新一路8号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-2f8b8740",
+      "name": "浔丰路邮政支局",
+      "province": "福建省",
+      "city": "泉州市",
+      "county": "丰泽区",
+      "postcode": "362021",
+      "address": "福建省泉州市丰泽区城东街道浔美工业区浔丰路194-2号顺通A901-905店面",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-56a8b557",
+      "name": "北门邮政所",
+      "province": "江西省",
+      "city": "抚州市",
+      "county": "广昌县",
+      "postcode": "344900",
+      "address": "江西省抚州市广昌县解放南路延伸西侧滨江壹号1楼22号23号商铺",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-d2727dac",
+      "name": "凤阳邮政所",
+      "province": "江西省",
+      "city": "新余市",
+      "county": "分宜县",
+      "postcode": "336616",
+      "address": "分宜县凤阳乡集镇",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-7b7da478",
+      "name": "赣东邮政所",
+      "province": "江西省",
+      "city": "抚州市",
+      "county": "临川区",
+      "postcode": "344099",
+      "address": "抚州市赣东大道28号",
+      "status": "已撤销",
+      "since": "2026-11-14",
+      "note": "已从当前参考库转入历史归档",
+      "history": [
+        {
+          "date": "2026-11-14",
+          "status": "已撤销",
+          "note": "参考库归档：撤销"
+        }
+      ]
+    },
+    {
+      "id": "cn-90201d71",
+      "name": "公园邮政所",
+      "province": "江西省",
+      "city": "南昌市",
+      "county": "东湖区",
+      "postcode": "330008",
+      "address": "江西省南昌市东湖区花园角91号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-7e448ac0",
+      "name": "南海邮政所",
+      "province": "江西省",
+      "city": "赣州市",
+      "county": "全南县",
+      "postcode": "341800",
+      "address": "寿梅路455号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-681d038d",
+      "name": "青原大道邮政支局",
+      "province": "江西省",
+      "city": "吉安市",
+      "county": "青原区",
+      "postcode": "343009",
+      "address": "江西省吉安市青原区吉安市青原区正气路16号吉安市青原区正气路16号吉安市正气路16号",
+      "status": "更名",
+      "since": "2026-10-18",
+      "note": "旧名称，现用名称见当地网点",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "更名",
+          "note": "参考库归档：名称变化"
+        }
+      ]
+    },
+    {
+      "id": "cn-91e4f379",
+      "name": "三兴邮政所",
+      "province": "江西省",
+      "city": "宜春市",
+      "county": "万载县",
+      "postcode": "336113",
+      "address": "江西省宜春市万载县三兴镇三兴街600号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-e0c6ae00",
+      "name": "上坊邮政所",
+      "province": "江西省",
+      "city": "上饶市",
+      "county": "万年县",
+      "postcode": "335599",
+      "address": "江西省上饶市万年县上坊乡高墩村324号（乡政府旁）",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-293c3481",
+      "name": "上奉邮政所",
+      "province": "江西省",
+      "city": "九江市",
+      "county": "修水县",
+      "postcode": "332411",
+      "address": "江西省修水县上奉镇观前街",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-425be5c9",
+      "name": "五丰邮政所",
+      "province": "江西省",
+      "city": "吉安市",
+      "county": "万安县",
+      "postcode": "343802",
+      "address": "江西省吉安市万安县五丰镇万安东大道中段",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-b1fd0de0",
+      "name": "豫章师范学院邮政所",
+      "province": "江西省",
+      "city": "南昌市",
+      "county": "新建区",
+      "postcode": "330060",
+      "address": "江西省南昌市新建区望城镇兴湾大道1999号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-cbd4623d",
+      "name": "占圩邮政所",
+      "province": "江西省",
+      "city": "抚州市",
+      "county": "东乡区",
+      "postcode": "331803",
+      "address": "江西省抚州市东乡区占圩镇",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-2d8534f4",
+      "name": "翥山西路邮政支局",
+      "province": "江西省",
+      "city": "景德镇市",
+      "county": "乐平市",
+      "postcode": "333399",
+      "address": "江西省景德镇市乐平市洎阳街道西大街",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-37fb2f58",
+      "name": "子实路邮政支局",
+      "province": "江西省",
+      "city": "南昌市",
+      "county": "新建区",
+      "postcode": "330100",
+      "address": "江西省南昌市新建区子实路261号、269号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-98e78d0b",
+      "name": "东盘邮政支局",
+      "province": "山东省",
+      "city": "临沂市",
+      "county": "临沭县",
+      "postcode": "276718",
+      "address": "临沭县玉山镇东盘街",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-01cb5325",
+      "name": "东三路邮政支局",
+      "province": "山东省",
+      "city": "东营市",
+      "county": "东营区",
+      "postcode": "257091",
+      "address": "山东省东营市东营区东城街道办开发区东三路111号6号楼102室",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-70a80367",
+      "name": "侯孟邮政支局",
+      "province": "山东省",
+      "city": "枣庄市",
+      "county": "台儿庄区",
+      "postcode": "277400",
+      "address": "枣庄市台儿庄区张山子镇侯孟乡",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-39723622",
+      "name": "火车站邮政所",
+      "province": "山东省",
+      "city": "济南市",
+      "county": "市中区",
+      "postcode": "250001",
+      "address": "济南市市中区经一路66-6号",
+      "status": "更名",
+      "since": "2026-10-18",
+      "note": "旧名称，现用名称见当地网点",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "更名",
+          "note": "参考库归档：名称变化"
+        }
+      ]
+    },
+    {
+      "id": "cn-f415e1dd",
+      "name": "利民邮政支局",
+      "province": "山东省",
+      "city": "济南市",
+      "county": "市中区",
+      "postcode": "277101",
+      "address": "枣庄市市中区君山东路10号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-2e353f98",
+      "name": "临盘邮政支局",
+      "province": "山东省",
+      "city": "德州市",
+      "county": "临邑县",
+      "postcode": "251507",
+      "address": "德州市临邑县临盘镇宏苑路南侧",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-c659e250",
+      "name": "三庄邮政支局",
+      "province": "山东省",
+      "city": "日照市",
+      "county": "东港区",
+      "postcode": "276821",
+      "address": "日照市东港区三庄镇驻地",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-c93d64a8",
+      "name": "下初邮政支局",
+      "province": "山东省",
+      "city": "威海市",
+      "county": "乳山市",
+      "postcode": "264501",
+      "address": "威海乳山市下初镇驻地",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-785501f3",
+      "name": "正阳路邮政支局",
+      "province": "山东省",
+      "city": "日照市",
+      "county": "东港区",
+      "postcode": "276899",
+      "address": "日照市东港区正阳路8号",
+      "status": "已撤销",
+      "since": "2026-10-26",
+      "note": "已从当前参考库转入历史归档",
+      "history": [
+        {
+          "date": "2026-10-26",
+          "status": "已撤销",
+          "note": "参考库归档：撤销"
+        }
+      ]
+    },
+    {
+      "id": "cn-476061db",
+      "name": "曹里邮政支局",
+      "province": "河南省",
+      "city": "周口市",
+      "county": "扶沟县",
+      "postcode": "461342",
+      "address": "河南省周口市扶沟县曹里乡曹里街中段路北",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-d0ac3bbe",
+      "name": "东工地邮政所",
+      "province": "河南省",
+      "city": "三门峡市",
+      "county": "义马市",
+      "postcode": "472302",
+      "address": "河南省三门峡市义马市前进街12号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-2c7c5c19",
+      "name": "东工人镇邮政支局",
+      "province": "河南省",
+      "city": "平顶山市",
+      "county": "卫东区",
+      "postcode": "467013",
+      "address": "河南省平顶山市卫东区东工人镇卫生学校对面",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-f2686bc6",
+      "name": "东庄邮政支局",
+      "province": "河南省",
+      "city": "安阳市",
+      "county": "内黄县",
+      "postcode": "456385",
+      "address": "安阳市内黄县东庄镇北街",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-9b46a97e",
+      "name": "古荥邮政所",
+      "province": "河南省",
+      "city": "郑州市",
+      "county": "惠济区",
+      "postcode": "450043",
+      "address": "河南省郑州市惠济区古荥大街中段",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-209dca9c",
+      "name": "龙门景区邮政所",
+      "province": "河南省",
+      "city": "洛阳市",
+      "county": "洛龙区",
+      "postcode": "471023",
+      "address": "河南省洛阳市洛龙区龙门石窟街道龙门社区龙门古街1-1009号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-14954639",
+      "name": "七里坪邮政支局",
+      "province": "河南省",
+      "city": "南阳市",
+      "county": "内乡县",
+      "postcode": "474365",
+      "address": "河南省南阳市内乡县七里坪乡秋林街577号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-b75a5663",
+      "name": "莘源路邮政所",
+      "province": "河南省",
+      "city": "三门峡市",
+      "county": "卢氏县",
+      "postcode": "472200",
+      "address": "河南省三门峡市卢氏县莘源路中段城关派出所西边",
+      "status": "更名",
+      "since": "2026-10-18",
+      "note": "旧名称，现用名称见当地网点",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "更名",
+          "note": "参考库归档：名称变化"
+        }
+      ]
+    },
+    {
+      "id": "cn-c0190703",
+      "name": "谭庄邮政支局",
+      "province": "河南省",
+      "city": "周口市",
+      "county": "商水县",
+      "postcode": "466141",
+      "address": "河南省周口市商水县谭庄镇",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-fc370b90",
+      "name": "位集邮政支局",
+      "province": "河南省",
+      "city": "周口市",
+      "county": "商水县",
+      "postcode": "466123",
+      "address": "河南省周口市商水县位集镇",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-266c2775",
+      "name": "仙居邮政支局",
+      "province": "河南省",
+      "city": "信阳市",
+      "county": "光山县",
+      "postcode": "465441",
+      "address": "河南省信阳市光山县仙居乡安乐巷3号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-32f88f98",
+      "name": "业庙乡邮政所",
+      "province": "河南省",
+      "city": "商丘市",
+      "county": "夏邑县",
+      "postcode": "476432",
+      "address": "河南省商丘市夏邑县业庙乡业庙大街中段",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-9af0fbba",
+      "name": "赵和邮政支局",
+      "province": "河南省",
+      "city": "焦作市",
+      "county": "孟州市",
+      "postcode": "454795",
+      "address": "河南省焦作市孟州市赵和镇西赵和村乡政府对面",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-4ef58fa0",
+      "name": "丁营邮政支局",
+      "province": "湖北省",
+      "city": "十堰市",
+      "county": "丹江口市",
+      "postcode": "442713",
+      "address": "湖北省十堰市丹江口市丁家营镇丁营大道150号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-9f9c3b5a",
+      "name": "东城邮政支局",
+      "province": "湖北省",
+      "city": "恩施土家族苗族自治州",
+      "county": "利川市",
+      "postcode": "445400",
+      "address": "利川市清江小区",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-a7486e06",
+      "name": "湖北大学邮政所",
+      "province": "湖北省",
+      "city": "武汉市",
+      "county": "武昌区",
+      "postcode": "430062",
+      "address": "湖北省武汉市武昌区武昌友谊大道368号湖北大学院内",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-64b48209",
+      "name": "黄土坡邮政所",
+      "province": "湖北省",
+      "city": "恩施土家族苗族自治州",
+      "county": "巴东县",
+      "postcode": "444309",
+      "address": "巴东县官渡口茶胜路3号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-1528cd46",
+      "name": "三号桥邮政支局",
+      "province": "湖北省",
+      "city": "咸宁市",
+      "county": "咸安区",
+      "postcode": "437100",
+      "address": "湖北省咸宁市咸安区淦河大道81号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-e2996569",
+      "name": "世纪城邮政支局",
+      "province": "湖北省",
+      "city": "天门市",
+      "county": "天门市",
+      "postcode": "431701",
+      "address": "湖北省天门市竟陵东环里（北）95号世纪城23号楼",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-2649a990",
+      "name": "下辛店镇邮政支局",
+      "province": "湖北省",
+      "city": "孝感市",
+      "county": "云梦县",
+      "postcode": "432502",
+      "address": "下辛店辛宜东路18号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-82291ca2",
+      "name": "一中花园邮政支局",
+      "province": "湖北省",
+      "city": "仙桃市",
+      "county": "仙桃市",
+      "postcode": "433099",
+      "address": "湖北省省直辖县仙桃市仙桃市黄金大道一中花园门面16－1号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-c9b4a570",
+      "name": "中心邮政支局",
+      "province": "湖北省",
+      "city": "宜昌市",
+      "county": "五峰土家族自治县",
+      "postcode": "443400",
+      "address": "五峰县沿河西路24-1号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-8c9267d7",
+      "name": "八局邮政支局",
+      "province": "湖南省",
+      "city": "长沙市",
+      "county": "天心区",
+      "postcode": "410004",
+      "address": "湖南省长沙市天心区南托街道伊莱克斯大道117号凯富南方鑫诚4栋商住楼114",
+      "status": "更名",
+      "since": "2026-10-18",
+      "note": "旧名称，现用名称见当地网点",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "更名",
+          "note": "参考库归档：名称变化"
+        }
+      ]
+    },
+    {
+      "id": "cn-9244123f",
+      "name": "拜殿邮政所",
+      "province": "湖南省",
+      "city": "衡阳市",
+      "county": "南岳区",
+      "postcode": "421999",
+      "address": "湖南省衡阳市南岳区寿岳乡船山村",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-a578b6c7",
+      "name": "步行街邮政所",
+      "province": "湖南省",
+      "city": "湘潭市",
+      "county": "湘乡市",
+      "postcode": "411400",
+      "address": "湘乡市步行街",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-2a004030",
+      "name": "乘风邮政所",
+      "province": "湖南省",
+      "city": "岳阳市",
+      "county": "临湘市",
+      "postcode": "414304",
+      "address": "聂市镇乘风街三角坪",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-8307eb22",
+      "name": "丁家邮政所",
+      "province": "湖南省",
+      "city": "怀化市",
+      "county": "中方县",
+      "postcode": "418011",
+      "address": "湖南省怀化市中方县接龙镇丁家村客运服务站对面",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-336f2a64",
+      "name": "井头圩邮政支局",
+      "province": "湖南省",
+      "city": "永州市",
+      "county": "东安县",
+      "postcode": "425906",
+      "address": "湖南省永州市东安县井头圩镇井源大道",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-aba6d3aa",
+      "name": "九里邮政所",
+      "province": "湖南省",
+      "city": "常德市",
+      "county": "临澧县",
+      "postcode": "415215",
+      "address": "湖南省常德市临澧县刻木山乡群玉社区泉2组",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-4b2e2736",
+      "name": "三合口邮政所",
+      "province": "湖南省",
+      "city": "张家界市",
+      "county": "慈利县",
+      "postcode": "427214",
+      "address": "慈利县三合口乡",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-a21494ba",
+      "name": "三尖邮政所",
+      "province": "湖南省",
+      "city": "娄底市",
+      "county": "冷水江市",
+      "postcode": "417507",
+      "address": "湖南省娄底市冷水江市三尖镇石槽邮政代办点",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-51bcd872",
+      "name": "三门邮政支局",
+      "province": "湖南省",
+      "city": "株洲市",
+      "county": "天元区",
+      "postcode": "412104",
+      "address": "湖南省株洲市天元区三门镇三门街",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-36329fbb",
+      "name": "城东邮政所",
+      "province": "广东省",
+      "city": "湛江市",
+      "county": "徐闻县",
+      "postcode": "524100",
+      "address": "广东徐闻县徐城镇城东大道中段",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-5868e110",
+      "name": "东风邮政支局",
+      "province": "广东省",
+      "city": "广州市",
+      "county": "从化区",
+      "postcode": "510920",
+      "address": "城郊街镇北路八巷1.2幢首层",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-e2179433",
+      "name": "东港邮政支局",
+      "province": "广东省",
+      "city": "揭阳市",
+      "county": "惠来县",
+      "postcode": "515238",
+      "address": "广东惠来东港镇新兴路",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-21dfe61f",
+      "name": "东平邮政所",
+      "province": "广东省",
+      "city": "惠州市",
+      "county": "博罗县",
+      "postcode": "516133",
+      "address": "广东省惠州市博罗县长宁镇东平管理区河东七巷一号（住宅）",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-e1be9a1b",
+      "name": "公明邮政所",
+      "province": "广东省",
+      "city": "深圳市",
+      "county": "光明区",
+      "postcode": "518106",
+      "address": "广东省深圳市光明区公明街道公明社区长春南路一号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-62a72a2a",
+      "name": "横江厦邮政所",
+      "province": "广东省",
+      "city": "东莞市",
+      "county": "东莞市",
+      "postcode": "523560",
+      "address": "广东省东莞市常平镇常马路213号",
+      "status": "更名",
+      "since": "2026-10-18",
+      "note": "旧名称，现用名称见当地网点",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "更名",
+          "note": "参考库归档：名称变化"
+        }
+      ]
+    },
+    {
+      "id": "cn-207c8a9d",
+      "name": "前锋邮政支局",
+      "province": "广东省",
+      "city": "云浮市",
+      "county": "云城区",
+      "postcode": "527529",
+      "address": "广东云安县前锋镇万福路",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-9ca49799",
+      "name": "三元里邮政所",
+      "province": "广东省",
+      "city": "东莞市",
+      "county": "东莞市",
+      "postcode": "523075",
+      "address": "广东省东莞市南城三元路6号101",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-62d0ba32",
+      "name": "天河南邮政支局",
+      "province": "广东省",
+      "city": "广州市",
+      "county": "天河区",
+      "postcode": "510620",
+      "address": "广东省广州市天河区天河南二路8号建丰大厦首层",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-626a3d81",
+      "name": "万江邮政所",
+      "province": "广东省",
+      "city": "东莞市",
+      "county": "东莞市",
+      "postcode": "523039",
+      "address": "东莞市万江街道莞穗路万江段19号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-63776603",
+      "name": "万景豪园邮政支局",
+      "province": "广东省",
+      "city": "佛山市",
+      "county": "三水区",
+      "postcode": "528100",
+      "address": "三水区云东海街鲁村路6号万景豪园15座104",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-7ab2b864",
+      "name": "维新邮政所",
+      "province": "广东省",
+      "city": "江门市",
+      "county": "台山市",
+      "postcode": "529254",
+      "address": "广东省台山市白沙镇三八河东路3号之二",
+      "status": "已撤销",
+      "since": "2026-11-05",
+      "note": "已从当前参考库转入历史归档",
+      "history": [
+        {
+          "date": "2026-11-05",
+          "status": "已撤销",
+          "note": "参考库归档：撤销"
+        }
+      ]
+    },
+    {
+      "id": "cn-7f3c2ad3",
+      "name": "西门邮政所",
+      "province": "广东省",
+      "city": "肇庆市",
+      "county": "端州区",
+      "postcode": "526020",
+      "address": "广东省肇庆市端州区正西路67号",
+      "status": "已撤销",
+      "since": "2026-10-18",
+      "note": "已从当前参考库转入历史归档",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "已撤销",
+          "note": "参考库归档：撤销"
+        }
+      ]
+    },
+    {
+      "id": "cn-ef0c641c",
+      "name": "旋风邮政所",
+      "province": "广东省",
+      "city": "深圳市",
+      "county": "宝安区",
+      "postcode": "518103",
+      "address": "深圳市宝安区福海街道新和社区富桥三区一期宿舍B2栋101-105",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-5b7d6e03",
+      "name": "一城邮政所",
+      "province": "广东省",
+      "city": "中山市",
+      "county": "中山市",
+      "postcode": "528403",
+      "address": "广东省中山市石岐街道康华路58号首层1卡",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-60c84839",
+      "name": "丹洲邮政所",
+      "province": "广西壮族自治区",
+      "city": "柳州市",
+      "county": "三江侗族自治县",
+      "postcode": "545502",
+      "address": "广西壮族自治区柳州市三江侗族自治县丹洲",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-c57ac33f",
+      "name": "电子科技大学尧山邮政所",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "county": "七星区",
+      "postcode": "541004",
+      "address": "广西壮族自治区桂林市灵川县灵朝路电子科技大学花江校区内",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-dc3c7688",
+      "name": "桂中邮政支局",
+      "province": "广西壮族自治区",
+      "city": "来宾市",
+      "county": "兴宾区",
+      "postcode": "546199",
+      "address": "广西壮族自治区来宾市兴宾区政和路341号富城国际A区8号楼盘古大道152号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-50da79cd",
+      "name": "南环邮政所",
+      "province": "广西壮族自治区",
+      "city": "梧州市",
+      "county": "万秀区",
+      "postcode": "543099",
+      "address": "广西壮族自治区梧州市万秀区南环路24号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-154afe67",
+      "name": "七洞邮政所",
+      "province": "广西壮族自治区",
+      "city": "来宾市",
+      "county": "兴宾区",
+      "postcode": "546129",
+      "address": "广西壮族自治区来宾市兴宾区七洞乡七洞街信用社旁",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-b508aa82",
+      "name": "七星邮政所",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "county": "七星区",
+      "postcode": "541004",
+      "address": "广西壮族自治区桂林市七星区漓江路9号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-f406b479",
+      "name": "上石镇邮政所",
+      "province": "广西壮族自治区",
+      "city": "崇左市",
+      "county": "凭祥市",
+      "postcode": "532604",
+      "address": "凭祥市上石镇西园街16号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-73e4a569",
+      "name": "师大本部邮政所",
+      "province": "广西壮族自治区",
+      "city": "桂林市",
+      "county": "秀峰区",
+      "postcode": "541001",
+      "address": "广西壮族自治区桂林市秀峰区王城1号",
+      "status": "更名",
+      "since": "2026-10-20",
+      "note": "旧名称，现用名称见当地网点",
+      "history": [
+        {
+          "date": "2026-10-20",
+          "status": "更名",
+          "note": "参考库归档：名称变化"
+        }
+      ]
+    },
+    {
+      "id": "cn-38869950",
+      "name": "桃源路邮政支局",
+      "province": "广西壮族自治区",
+      "city": "南宁市",
+      "county": "青秀区",
+      "postcode": "530021",
+      "address": "广西壮族自治区南宁市青秀区白沙大桥北岸延伸向双拥路引桥桥底",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-4e57499a",
+      "name": "万加邮政支局",
+      "province": "广西壮族自治区",
+      "city": "南宁市",
+      "county": "上林县",
+      "postcode": "530503",
+      "address": "广西壮族自治区南宁市上林县巷贤镇万嘉村万加街125号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-abfb601b",
+      "name": "乌家邮政所",
+      "province": "广西壮族自治区",
+      "city": "北海市",
+      "county": "合浦县",
+      "postcode": "536128",
+      "address": "广西壮族自治区北海市合浦县乌家镇新城街9",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-302f3387",
+      "name": "中华路邮政支局",
+      "province": "广西壮族自治区",
+      "city": "南宁市",
+      "county": "西乡塘区",
+      "postcode": "530001",
+      "address": "广西壮族自治区南宁市兴宁区朝阳街道朝阳社区中华路66号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-9964ac59",
+      "name": "东风路邮政所",
+      "province": "海南省",
+      "city": "昌江黎族自治县",
+      "county": "昌江黎族自治县",
+      "postcode": "572700",
+      "address": "海南省昌江黎族自治县石碌镇东风路20号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-5229e62f",
+      "name": "东英邮政所",
+      "province": "海南省",
+      "city": "临高县",
+      "county": "临高县",
+      "postcode": "571837",
+      "address": "海南省临高县东英镇东英圩临美街65号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-789d6a0d",
+      "name": "灵山邮政支局",
+      "province": "海南省",
+      "city": "海口市",
+      "county": "美兰区",
+      "postcode": "571126",
+      "address": "海南省灵山镇新大洲大道713号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-6d484058",
+      "name": "南沙群岛邮政支局",
+      "province": "海南省",
+      "city": "",
+      "county": "南沙区",
+      "postcode": "573299",
+      "address": "海南省三沙市南沙区永暑礁",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-57e976b7",
+      "name": "三家邮政所",
+      "province": "海南省",
+      "city": "东方市",
+      "county": "东方市",
+      "postcode": "572623",
+      "address": "海南省东方市三家镇永宁街16号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-0f15ad5c",
+      "name": "三亚学院邮政所",
+      "province": "海南省",
+      "city": "三亚市",
+      "county": "吉阳区",
+      "postcode": "572022",
+      "address": "海南省三亚市吉阳区学院路三亚学院校区内",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-f6344bbc",
+      "name": "三月三大道邮政支局",
+      "province": "海南省",
+      "city": "五指山市",
+      "county": "五指山市",
+      "postcode": "572299",
+      "address": "海南省省直辖县五指山市三月三大道104号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-296760b0",
+      "name": "万州大道邮政支局",
+      "province": "海南省",
+      "city": "万宁市",
+      "county": "万宁市",
+      "postcode": "571500",
+      "address": "海南省万宁市万城镇万州大道105号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-7d1960e4",
+      "name": "新镇街邮政支局",
+      "province": "海南省",
+      "city": "临高县",
+      "county": "临高县",
+      "postcode": "571899",
+      "address": "海南省临高县临城镇新镇街",
+      "status": "更名",
+      "since": "2026-10-29",
+      "note": "旧名称，现用名称见当地网点",
+      "history": [
+        {
+          "date": "2026-10-29",
+          "status": "更名",
+          "note": "参考库归档：名称变化"
+        }
+      ]
+    },
+    {
+      "id": "cn-093804a3",
+      "name": "演丰邮政支局",
+      "province": "海南省",
+      "city": "海口市",
+      "county": "美兰区",
+      "postcode": "571129",
+      "address": "海南省海口市美兰区演丰镇新区13栋D104-105铺面",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-a3bba2d1",
+      "name": "一七00邮政所",
+      "province": "海南省",
+      "city": "乐东黎族自治县",
+      "county": "乐东黎族自治县",
+      "postcode": "572528",
+      "address": "海南省乐东黎族自治县大安镇机场路南仇新村93号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-3ec3808f",
+      "name": "关龙邮政所",
+      "province": "重庆市",
+      "city": "重庆市",
+      "county": "万州区",
+      "postcode": "404081",
+      "address": "万州区余家镇关龙街上",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-cb1dedae",
+      "name": "光彩市场邮政所",
+      "province": "重庆市",
+      "city": "重庆市",
+      "county": "万州区",
+      "postcode": "404150",
+      "address": "万州区沙龙路828号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-aac6b73d",
+      "name": "和平路邮政所",
+      "province": "重庆市",
+      "city": "重庆市",
+      "county": "铜梁区",
+      "postcode": "402560",
+      "address": "重庆市重庆市铜梁区巴川街道东方社区云龙街122号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-dd940a2c",
+      "name": "九池邮政所",
+      "province": "重庆市",
+      "city": "重庆市",
+      "county": "万州区",
+      "postcode": "404001",
+      "address": "万州区九池乡九中路10号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-dbc68853",
+      "name": "三峡医专邮政所",
+      "province": "重庆市",
+      "city": "重庆市",
+      "county": "万州区",
+      "postcode": "404120",
+      "address": "万州区天星路322号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-36cda65d",
+      "name": "三元场邮政所",
+      "province": "重庆市",
+      "city": "重庆市",
+      "county": "万州区",
+      "postcode": "404074",
+      "address": "重庆市万州区分水镇三元场58号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-630579d5",
+      "name": "五新路邮政所",
+      "province": "重庆市",
+      "city": "重庆市",
+      "county": "万州区",
+      "postcode": "404027",
+      "address": "重庆市万州区重庆市万州区新田镇五新路250-252号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-c75d7054",
+      "name": "余家邮政所",
+      "province": "重庆市",
+      "city": "重庆市",
+      "county": "万州区",
+      "postcode": "404046",
+      "address": "万州区余家镇场上",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-103cc82e",
+      "name": "丁字桥镇乐兴场邮政所",
+      "province": "四川省",
+      "city": "南充市",
+      "county": "仪陇县",
+      "postcode": "637635",
+      "address": "四川省南充市仪陇县丁字桥镇乐兴场农村社区客属新街52号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-85ffefa2",
+      "name": "凤凰路邮政所",
+      "province": "四川省",
+      "city": "南充市",
+      "county": "高坪区",
+      "postcode": "637100",
+      "address": "四川省南充市高坪区都京街道都京社区凤凰路140号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-938b10b1",
+      "name": "久庆邮政支局",
+      "province": "四川省",
+      "city": "宜宾市",
+      "county": "兴文县",
+      "postcode": "644412",
+      "address": "四川省宜宾市兴文县古宋镇光明新城恒阳国际中心1幢2单元15号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-0bf5b662",
+      "name": "临江邮政所",
+      "province": "四川省",
+      "city": "内江市",
+      "county": "市中区",
+      "postcode": "614013",
+      "address": "四川省乐山市市中区平兴镇临江街131号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-75bfd932",
+      "name": "上两邮政所",
+      "province": "四川省",
+      "city": "巴中市",
+      "county": "南江县",
+      "postcode": "636682",
+      "address": "四川省巴中市南江县桥亭镇洋滩村银河罐组7号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-c38e8941",
+      "name": "双扶店邮政所",
+      "province": "四川省",
+      "city": "内江市",
+      "county": "东兴区",
+      "postcode": "641107",
+      "address": "四川省内江市东兴区白合镇报恩寺村2组",
+      "status": "更名",
+      "since": "2026-10-18",
+      "note": "旧名称，现用名称见当地网点",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "更名",
+          "note": "参考库归档：名称变化"
+        }
+      ]
+    },
+    {
+      "id": "cn-d528e907",
+      "name": "万缘邮政支局",
+      "province": "四川省",
+      "city": "广元市",
+      "county": "利州区",
+      "postcode": "628017",
+      "address": "四川省广元市利州区万缘街道文达路90号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-04692ef0",
+      "name": "中心路邮政支局",
+      "province": "四川省",
+      "city": "乐山市",
+      "county": "五通桥区",
+      "postcode": "614899",
+      "address": "四川省乐山市五通桥区竹根镇中心路402号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-28b7c80b",
+      "name": "中心邮政所",
+      "province": "四川省",
+      "city": "凉山彝族自治州",
+      "county": "会东县",
+      "postcode": "615202",
+      "address": "四川省凉山州会东县姜州镇郑家坝村2组94号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-f1037430",
+      "name": "白沙邮政支局",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "county": "瓮安县",
+      "postcode": "550411",
+      "address": "贵州省黔南布依族苗族自治州瓮安县建中镇白沙村",
+      "status": "更名",
+      "since": "2026-10-18",
+      "note": "旧名称，现用名称见当地网点",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "更名",
+          "note": "参考库归档：名称变化"
+        }
+      ]
+    },
+    {
+      "id": "cn-56c04567",
+      "name": "场坝邮政所",
+      "province": "贵州省",
+      "city": "六盘水市",
+      "county": "钟山区",
+      "postcode": "553029",
+      "address": "贵州省六盘水市钟山区杨柳街道菜园社区人民路中段954号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-5b715809",
+      "name": "丰乐邮政支局",
+      "province": "贵州省",
+      "city": "",
+      "county": "务川仡佬族苗族自治县",
+      "postcode": "564301",
+      "address": "贵州省遵义市务川仡佬族苗族自治县丰乐镇丰乐社区中街",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-5968992e",
+      "name": "金石邮政所",
+      "province": "贵州省",
+      "city": "贵阳市",
+      "county": "花溪区",
+      "postcode": "550029",
+      "address": "贵州省贵阳市花溪区石板镇合朋村金石钢材五金机电城南A区",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-7a9c12a9",
+      "name": "老坟嘴邮政所",
+      "province": "贵州省",
+      "city": "黔南布依族苗族自治州",
+      "county": "瓮安县",
+      "postcode": "550407",
+      "address": "贵州省黔南布依族苗族自治州瓮安县永和镇红岩村政府门面1号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-303b6026",
+      "name": "亮岩邮政所",
+      "province": "贵州省",
+      "city": "毕节市",
+      "county": "七星关区",
+      "postcode": "551704",
+      "address": "贵州省毕节市七星关区亮岩镇亮岩社区街道",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-8cf930db",
+      "name": "三岔河邮政所",
+      "province": "贵州省",
+      "city": "遵义市",
+      "county": "习水县",
+      "postcode": "564600",
+      "address": "贵州省遵义市习水县三岔河镇大坝河村天堂坝街上",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-e3f29fb6",
+      "name": "上关邮政支局",
+      "province": "贵州省",
+      "city": "安顺市",
+      "county": "关岭布依族苗族自治县",
+      "postcode": "561306",
+      "address": "贵州省安顺市关岭布依族苗族自治县上关镇街上",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-9e5a19b8",
+      "name": "下坝邮政所",
+      "province": "贵州省",
+      "city": "贵阳市",
+      "county": "乌当区",
+      "postcode": "550022",
+      "address": "贵州省贵阳市乌当区下坝镇下坝村下坝街上173号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-0bf54e7e",
+      "name": "下溪邮政支局",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "county": "万山区",
+      "postcode": "554204",
+      "address": "贵州省铜仁市万山区下溪侗族乡下溪社区兴盛路7号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-3c40ba16",
+      "name": "小碧邮政所",
+      "province": "贵州省",
+      "city": "贵阳市",
+      "county": "南明区",
+      "postcode": "550005",
+      "address": "贵州省贵阳市南明区小碧布依族苗族乡龙洞堡机场三岔路27号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-289577dc",
+      "name": "中华路邮政支局",
+      "province": "贵州省",
+      "city": "铜仁市",
+      "county": "玉屏侗族自治县",
+      "postcode": "554099",
+      "address": "贵州省铜仁市玉屏侗族自治县皂角坪街道四眼塘社区中华路3号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-e2e6aafe",
+      "name": "中寨邮政支局",
+      "province": "贵州省",
+      "city": "六盘水市",
+      "county": "六枝特区",
+      "postcode": "553406",
+      "address": "贵州省六盘水市六枝特区中寨苗族彝族布依族乡农村信用合作社（中寨分社）东北侧约130米",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-dda0b191",
+      "name": "国茶港邮政所",
+      "province": "云南省",
+      "city": "昆明市",
+      "county": "五华区",
+      "postcode": "650102",
+      "address": "云南省昆明市五华区普吉片区科普路段固地尚诚商务中心4幢1层5号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-67902578",
+      "name": "静山路邮政支局",
+      "province": "云南省",
+      "city": "楚雄彝族自治州",
+      "county": "武定县",
+      "postcode": "651699",
+      "address": "云南省楚雄彝族自治州武定县狮山镇北片区静山路",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-5500eb1d",
+      "name": "九保邮政所",
+      "province": "云南省",
+      "city": "德宏傣族景颇族自治州",
+      "county": "梁河县",
+      "postcode": "679200",
+      "address": "云南省德宏傣族景颇族自治州梁河县九保阿昌族乡九保村横街12号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-1fe87e98",
+      "name": "马金铺邮政所",
+      "province": "云南省",
+      "city": "昆明市",
+      "county": "呈贡区",
+      "postcode": "650503",
+      "address": "呈贡马金铺乡化城办事处",
+      "status": "已撤销",
+      "since": "2026-10-18",
+      "note": "已从当前参考库转入历史归档",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "已撤销",
+          "note": "参考库归档：撤销"
+        }
+      ]
+    },
+    {
+      "id": "cn-4c78e8d5",
+      "name": "南塘街邮政支局",
+      "province": "云南省",
+      "city": "临沧市",
+      "county": "临翔区",
+      "postcode": "677099",
+      "address": "云南省临沧市临翔区凤翔街道南屏社区南塘街132号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-4325f8e5",
+      "name": "人民路邮政支局",
+      "province": "云南省",
+      "city": "大理白族自治州",
+      "county": "云龙县",
+      "postcode": "672700",
+      "address": "云南省大理白族自治州云龙县诺邓镇石门社区人民路57号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-ba0a4c6a",
+      "name": "人民路邮政支局",
+      "province": "云南省",
+      "city": "文山壮族苗族自治州",
+      "county": "丘北县",
+      "postcode": "663200",
+      "address": "丘北县锦屏镇人民路4号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-2dcc6cc8",
+      "name": "舍块邮政所",
+      "province": "云南省",
+      "city": "昆明市",
+      "county": "东川区",
+      "postcode": "654104",
+      "address": "云南省昆明市东川区舍块乡舍块村",
+      "status": "更名",
+      "since": "2026-10-18",
+      "note": "旧名称，现用名称见当地网点",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "更名",
+          "note": "参考库归档：名称变化"
+        }
+      ]
+    },
+    {
+      "id": "cn-6bb11ec6",
+      "name": "万兴邮政所",
+      "province": "云南省",
+      "city": "保山市",
+      "county": "施甸县",
+      "postcode": "678299",
+      "address": "万兴街子",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-dc88e831",
+      "name": "乌东德电站邮政所",
+      "province": "云南省",
+      "city": "昆明市",
+      "county": "禄劝彝族苗族自治县",
+      "postcode": "651512",
+      "address": "云南省昆明市禄劝彝族苗族自治县乌东德小集镇新村村委会旁",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-2d13c6bb",
+      "name": "小坝邮政所",
+      "province": "云南省",
+      "city": "昆明市",
+      "county": "盘龙区",
+      "postcode": "650224",
+      "address": "云南省昆明市盘龙区穿金路旗云巷9号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-0dcb6b87",
+      "name": "兴泉邮政支局",
+      "province": "云南省",
+      "city": "丽江市",
+      "county": "华坪县",
+      "postcode": "674801",
+      "address": "云南省丽江市华坪县兴泉镇兴泉社区大兴街邮政所",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-ab8242c6",
+      "name": "玉龙雪山邮政所",
+      "province": "云南省",
+      "city": "丽江市",
+      "county": "古城区",
+      "postcode": "674199",
+      "address": "云南省丽江市玉龙纳西族自治县大具乡玉龙雪山景区",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-042f2f79",
+      "name": "云纺邮政支局",
+      "province": "云南省",
+      "city": "昆明市",
+      "county": "西山区",
+      "postcode": "650034",
+      "address": "云南省昆明市西山区环城南路668号云纺商业区国际商厦第1层第073号商铺",
+      "status": "已撤销",
+      "since": "2026-10-18",
+      "note": "已从当前参考库转入历史归档",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "已撤销",
+          "note": "参考库归档：撤销"
+        }
+      ]
+    },
+    {
+      "id": "cn-17f34594",
+      "name": "中排邮政所",
+      "province": "云南省",
+      "city": "怒江傈僳族自治州",
+      "county": "兰坪白族普米族自治县",
+      "postcode": "671404",
+      "address": "云南省兰坪县中排乡",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-a620b554",
+      "name": "邦宗邮政所",
+      "province": "西藏自治区",
+      "city": "",
+      "county": "米林县",
+      "postcode": "860501",
+      "address": "西藏自治区林芝地区米林县西藏自治区林芝市米林县羌纳乡邦宗村部队院内",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-7805eab6",
+      "name": "达嘎乡邮政所",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "county": "曲水县",
+      "postcode": "850612",
+      "address": "西藏自治区拉萨曲水达嘎",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-4db4c44e",
+      "name": "丁青大道邮政支局",
+      "province": "西藏自治区",
+      "city": "昌都市",
+      "county": "丁青县",
+      "postcode": "855799",
+      "address": "西藏自治区昌都市丁青县丁青大道8号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-4e50f9c2",
+      "name": "东郊藏热路邮政所",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "county": "城关区",
+      "postcode": "850011",
+      "address": "拉萨市城关区藏热路",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-9bd471ea",
+      "name": "东坡路邮政支局",
+      "province": "西藏自治区",
+      "city": "林芝市",
+      "county": "墨脱县",
+      "postcode": "860700",
+      "address": "西藏自治区林芝市墨脱县东波路3号附3号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-0fdfe1ca",
+      "name": "古姆乡邮政所",
+      "province": "西藏自治区",
+      "city": "阿里地区",
+      "county": "改则县",
+      "postcode": "859212",
+      "address": "西藏自治区阿里改则古姆",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-df79e8fa",
+      "name": "江让乡邮政所",
+      "province": "西藏自治区",
+      "city": "阿里地区",
+      "county": "措勤县",
+      "postcode": "859315",
+      "address": "西藏自治区阿里措勤江让",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-45f8b761",
+      "name": "勒乡邮政所",
+      "province": "西藏自治区",
+      "city": "",
+      "county": "错那县",
+      "postcode": "856705",
+      "address": "西藏自治区山南市错那县勒乡",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-a1ab451c",
+      "name": "上亚东乡邮政所",
+      "province": "西藏自治区",
+      "city": "日喀则市",
+      "county": "亚东县",
+      "postcode": "857615",
+      "address": "上亚东乡",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-36636f97",
+      "name": "文创园区邮政所",
+      "province": "西藏自治区",
+      "city": "拉萨市",
+      "county": "拉萨市",
+      "postcode": "850001",
+      "address": "西藏自治区拉萨市拉萨市扎基中路",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-b15133e1",
+      "name": "协德乡邮政所",
+      "province": "西藏自治区",
+      "city": "那曲市",
+      "county": "双湖县",
+      "postcode": "853316",
+      "address": "西藏那曲双湖和平",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-61e4a4c1",
+      "name": "亚堆乡邮政所",
+      "province": "西藏自治区",
+      "city": "山南市",
+      "county": "乃东区",
+      "postcode": "856106",
+      "address": "西藏自治区山南市乃东区亚堆乡",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-ff1fc0dc",
+      "name": "东周邮政支局",
+      "province": "陕西省",
+      "city": "咸阳市",
+      "county": "三原县",
+      "postcode": "713814",
+      "address": "三原县西张村",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-ff218dfa",
+      "name": "凤冠邮政支局",
+      "province": "陕西省",
+      "city": "商洛市",
+      "county": "丹凤县",
+      "postcode": "726200",
+      "address": "陕西省商洛市丹凤县龙驹寨街道办迎宾路下段西侧",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-bdc48174",
+      "name": "三岔邮政所",
+      "province": "陕西省",
+      "city": "宝鸡市",
+      "county": "凤县",
+      "postcode": "721711",
+      "address": "凤县留凤关镇三岔村",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-05026a96",
+      "name": "三星邮政支局",
+      "province": "陕西省",
+      "city": "安康市",
+      "county": "宁陕县",
+      "postcode": "711699",
+      "address": "陕西省安康市宁陕县城关镇星河路3号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-e05197cc",
+      "name": "上高寨邮政所",
+      "province": "陕西省",
+      "city": "榆林市",
+      "county": "佳县",
+      "postcode": "719208",
+      "address": "陕西省榆林市佳县刘国具镇上高寨村",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-611868ea",
+      "name": "上马营邮政所",
+      "province": "陕西省",
+      "city": "宝鸡市",
+      "county": "金台区",
+      "postcode": "721015",
+      "address": "陕西省宝鸡市金台区东风路街道宝铁社区14号华苑南区",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-82bbc2a4",
+      "name": "十亩地邮政所",
+      "province": "陕西省",
+      "city": "汉中市",
+      "county": "佛坪县",
+      "postcode": "723400",
+      "address": "陕西省汉中市佛坪县大河坝镇谭家河村高家梁移民点",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-52de1fa7",
+      "name": "五谷城邮政所",
+      "province": "陕西省",
+      "city": "延安市",
+      "county": "吴起县",
+      "postcode": "717604",
+      "address": "五谷城乡",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-cc3ef206",
+      "name": "细柳邮政支局",
+      "province": "陕西省",
+      "city": "西安市",
+      "county": "长安区",
+      "postcode": "710117",
+      "address": "陕西省西安市长安区细柳街办府君庙东路18号",
+      "status": "已撤销",
+      "since": "2026-11-19",
+      "note": "已从当前参考库转入历史归档",
+      "history": [
+        {
+          "date": "2026-11-19",
+          "status": "已撤销",
+          "note": "参考库归档：撤销"
+        }
+      ]
+    },
+    {
+      "id": "cn-873d5777",
+      "name": "玉祥门邮政所",
+      "province": "陕西省",
+      "city": "西安市",
+      "county": "莲湖区",
+      "postcode": "710082",
+      "address": "陕西省西安市莲湖区大土门20号开远半岛7号楼1楼莲湖区市民中心大厅内",
+      "status": "已撤销",
+      "since": "2026-11-01",
+      "note": "已从当前参考库转入历史归档",
+      "history": [
+        {
+          "date": "2026-11-01",
+          "status": "已撤销",
+          "note": "参考库归档：撤销"
+        }
+      ]
+    },
+    {
+      "id": "cn-4f711c75",
+      "name": "东塬邮政所",
+      "province": "甘肃省",
+      "city": "临夏回族自治州",
+      "county": "东乡族自治县",
+      "postcode": "731407",
+      "address": "甘肃省临夏回族自治州东乡族自治县东塬乡东塬村",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-b8f0d3f0",
+      "name": "高崖邮政支局",
+      "province": "甘肃省",
+      "city": "兰州市",
+      "county": "榆中县",
+      "postcode": "730113",
+      "address": "甘肃省榆中县高崖镇高崖村125号",
+      "status": "更名",
+      "since": "2026-12-08",
+      "note": "旧名称，现用名称见当地网点",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "status": "更名",
+          "note": "参考库归档：名称变化"
+        }
+      ]
+    },
+    {
+      "id": "cn-ec20a937",
+      "name": "和诚路邮政支局",
+      "province": "甘肃省",
+      "city": "嘉峪关市",
+      "county": "嘉峪关市",
+      "postcode": "735100",
+      "address": "甘肃省嘉峪关市嘉峪关市胜利南路广汇小区楼下49栋1号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-7e729bfe",
+      "name": "兰泉路邮政支局",
+      "province": "甘肃省",
+      "city": "兰州市",
+      "county": "皋兰县",
+      "postcode": "730299",
+      "address": "甘肃省兰州市皋兰县兰泉路2",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-7a0629bd",
+      "name": "彭家坪邮政所",
+      "province": "甘肃省",
+      "city": "兰州市",
+      "county": "七里河区",
+      "postcode": "730050",
+      "address": "甘肃省兰州市七里河区彭家坪镇王家堡村3号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-750712f2",
+      "name": "平安路邮政支局",
+      "province": "甘肃省",
+      "city": "兰州市",
+      "county": "红古区",
+      "postcode": "730084",
+      "address": "甘肃省兰州市红古区平安路603号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-77b59198",
+      "name": "人民路邮政所",
+      "province": "甘肃省",
+      "city": "天水市",
+      "county": "张家川回族自治县",
+      "postcode": "741599",
+      "address": "张川县人民西路３号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-9c2fd314",
+      "name": "上关邮政所",
+      "province": "甘肃省",
+      "city": "平凉市",
+      "county": "华亭市",
+      "postcode": "744104",
+      "address": "华亭县上关乡",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-80dcca76",
+      "name": "上里塬邮政所",
+      "province": "甘肃省",
+      "city": "庆阳市",
+      "county": "华池县",
+      "postcode": "745605",
+      "address": "华池上里塬乡街道",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-8c51eac4",
+      "name": "上营邮政所",
+      "province": "甘肃省",
+      "city": "定西市",
+      "county": "临洮县",
+      "postcode": "730517",
+      "address": "甘肃省临洮县上营乡上营村",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-955de839",
+      "name": "义乌邮政支局",
+      "province": "甘肃省",
+      "city": "兰州市",
+      "county": "七里河区",
+      "postcode": "730050",
+      "address": "甘肃省兰州市七里河区西津东路415号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-47e02602",
+      "name": "朝阳邮政支局",
+      "province": "青海省",
+      "city": "西宁市",
+      "county": "城北区",
+      "postcode": "810028",
+      "address": "青海省西宁市城北区朝阳西路44号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-ca44b267",
+      "name": "倒淌河镇邮政所",
+      "province": "青海省",
+      "city": "海南藏族自治州",
+      "county": "共和县",
+      "postcode": "813001",
+      "address": "青海海南州共和倒淌河0",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-57bf5cf0",
+      "name": "东坝乡邮政所",
+      "province": "青海省",
+      "city": "玉树藏族自治州",
+      "county": "囊谦县",
+      "postcode": "815299",
+      "address": "青海省玉树藏族自治州囊谦县东坝乡人民政府对面",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-5f400536",
+      "name": "黄河路邮政支局",
+      "province": "青海省",
+      "city": "西宁市",
+      "county": "城西区",
+      "postcode": "810008",
+      "address": "青海省西宁市城西区黄河路86号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-172c97b7",
+      "name": "久治长江路邮政支局",
+      "province": "青海省",
+      "city": "果洛藏族自治州",
+      "county": "久治县",
+      "postcode": "814499",
+      "address": "青海省果洛藏族自治州久治县智青松多镇长江路77号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-1e4c3fb8",
+      "name": "人民东路邮政支局",
+      "province": "青海省",
+      "city": "",
+      "county": "大柴旦",
+      "postcode": "816299",
+      "address": "青海省海西蒙古族藏族自治州大柴旦人民东路40号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-8466cc20",
+      "name": "文景街邮政所",
+      "province": "青海省",
+      "city": "西宁市",
+      "county": "城西区",
+      "postcode": "810008",
+      "address": "青海省西宁市城西区五四西路57号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-bf08614b",
+      "name": "乌兰东大街邮政支局",
+      "province": "青海省",
+      "city": "海西蒙古族藏族自治州",
+      "county": "乌兰县",
+      "postcode": "817199",
+      "address": "青海省海西蒙古族藏族自治州乌兰县幸福路1号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-3290bfd9",
+      "name": "五四大街邮政支局",
+      "province": "青海省",
+      "city": "西宁市",
+      "county": "城西区",
+      "postcode": "810001",
+      "address": "青海省西宁市城西区五四大街18号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-b4aa8696",
+      "name": "下营乡邮政所",
+      "province": "青海省",
+      "city": "海东市",
+      "county": "乐都区",
+      "postcode": "810799",
+      "address": "青海省海东乐都下营下营村",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-74a0667c",
+      "name": "伊克乌兰乡邮政所",
+      "province": "青海省",
+      "city": "海北藏族自治州",
+      "county": "刚察县",
+      "postcode": "812399",
+      "address": "青海省海北州刚察县伊克乌兰乡尕曲村",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-f4603f6f",
+      "name": "北街邮政所",
+      "province": "宁夏回族自治区",
+      "city": "中卫市",
+      "county": "海原县",
+      "postcode": "755299",
+      "address": "宁夏回族自治区中卫市海原县北街",
+      "status": "更名",
+      "since": "2026-10-19",
+      "note": "旧名称，现用名称见当地网点",
+      "history": [
+        {
+          "date": "2026-10-19",
+          "status": "更名",
+          "note": "参考库归档：名称变化"
+        }
+      ]
+    },
+    {
+      "id": "cn-7658d74e",
+      "name": "东塔寺乡邮政所",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "county": "利通区",
+      "postcode": "751199",
+      "address": "宁夏回族自治区吴忠市利通区东塔寺乡洼路沟村卫生室右侧",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-a9a7a6dc",
+      "name": "喊叫水邮政所",
+      "province": "宁夏回族自治区",
+      "city": "中卫市",
+      "county": "中宁县",
+      "postcode": "755107",
+      "address": "宁夏回族自治区中卫市中宁县喊叫水乡乡镇府向北500米",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-9c21ed27",
+      "name": "丽日小区邮政所",
+      "province": "宁夏回族自治区",
+      "city": "石嘴山市",
+      "county": "大武口区",
+      "postcode": "753099",
+      "address": "宁夏回族自治区石嘴山市大武口区锦林街道丽日二区15号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-d4df9fc8",
+      "name": "利宁南街邮政所",
+      "province": "宁夏回族自治区",
+      "city": "吴忠市",
+      "county": "利通区",
+      "postcode": "751199",
+      "address": "利宁南街秦渠西侧秦韵花园5-2号商用楼113、114号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-167b7f7d",
+      "name": "三营邮政所",
+      "province": "宁夏回族自治区",
+      "city": "固原市",
+      "county": "原州区",
+      "postcode": "756003",
+      "address": "原州区三营镇街道",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-6b129911",
+      "name": "沙坡头邮政所",
+      "province": "宁夏回族自治区",
+      "city": "中卫市",
+      "county": "沙坡头区",
+      "postcode": "755099",
+      "address": "中卫市沙坡头区新镇",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-8fb41b88",
+      "name": "西湖邮政所",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "county": "金凤区",
+      "postcode": "750016",
+      "address": "宁夏回族自治区银川市金凤区丰登镇丰阅东巷71号",
+      "status": "已撤销",
+      "since": "2026-11-27",
+      "note": "已从当前参考库转入历史归档",
+      "history": [
+        {
+          "date": "2026-11-27",
+          "status": "已撤销",
+          "note": "参考库归档：撤销"
+        }
+      ]
+    },
+    {
+      "id": "cn-e91b3313",
+      "name": "余丁邮政所",
+      "province": "宁夏回族自治区",
+      "city": "中卫市",
+      "county": "中宁县",
+      "postcode": "755199",
+      "address": "中宁县余丁乡",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-249f21a8",
+      "name": "中山北街邮政所",
+      "province": "宁夏回族自治区",
+      "city": "银川市",
+      "county": "兴庆区",
+      "postcode": "750004",
+      "address": "宁夏回族自治区银川市兴庆区中山北街363",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-f3e0fedf",
+      "name": "巴音布鲁克邮政所",
+      "province": "新疆维吾尔自治区",
+      "city": "巴音郭楞蒙古自治州",
+      "county": "和静县",
+      "postcode": "841308",
+      "address": "新疆维吾尔自治区巴音郭楞蒙古自治州和静县巴音布鲁克镇游客中心一楼",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-fd1577bb",
+      "name": "查干屯格邮政支局",
+      "province": "新疆维吾尔自治区",
+      "city": "塔城地区",
+      "county": "和布克赛尔蒙古自治县",
+      "postcode": "834409",
+      "address": "新疆维吾尔自治区塔城地区和布克赛尔蒙古自治县184团长虹西路262号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-2d041b50",
+      "name": "东城邮政支局",
+      "province": "新疆维吾尔自治区",
+      "city": "巴音郭楞蒙古自治州",
+      "county": "焉耆回族自治县",
+      "postcode": "841100",
+      "address": "新疆维吾尔自治区巴音郭楞蒙古自治州焉耆回族自治县新桥路新元小区9-10号楼底商12号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-9e7cb105",
+      "name": "佛尕善邮政支局",
+      "province": "新疆维吾尔自治区",
+      "city": "可克达拉市",
+      "county": "可克达拉市",
+      "postcode": "835301",
+      "address": "新疆维吾尔自治区可克达拉市城区",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-3415949b",
+      "name": "吉祥路邮政所",
+      "province": "新疆维吾尔自治区",
+      "city": "克拉玛依市",
+      "county": "克拉玛依区",
+      "postcode": "834099",
+      "address": "吉祥风情街72-104",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-4a60a711",
+      "name": "七十团邮政支局",
+      "province": "新疆维吾尔自治区",
+      "city": "伊犁哈萨克自治州",
+      "county": "伊宁县",
+      "postcode": "835116",
+      "address": "伊宁县谊群镇",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-22d6fac2",
+      "name": "三坪邮政支局",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "county": "乌鲁木齐县",
+      "postcode": "830032",
+      "address": "新疆维吾尔自治区乌鲁木齐市头屯河区三坪农场场部屯坪北路79号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-8cb31494",
+      "name": "铁十二街邮政支局",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "county": "头屯河区",
+      "postcode": "830023",
+      "address": "新疆维吾尔自治区乌鲁木齐市头屯河区火车西站片区街道机务段西街24号",
+      "status": "已撤销",
+      "since": "2026-10-18",
+      "note": "已从当前参考库转入历史归档",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "已撤销",
+          "note": "参考库归档：撤销"
+        }
+      ]
+    },
+    {
+      "id": "cn-2451bc29",
+      "name": "苇湖梁邮政支局",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "county": "水磨沟区",
+      "postcode": "830017",
+      "address": "新疆维吾尔自治区乌鲁木齐市水磨沟区七道湾街道七道湾南路1468号",
+      "status": "暂停",
+      "since": "2026-10-18",
+      "note": "名称后缀标注营业状态",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "status": "暂停",
+          "note": "官网网点名称标注"
+        }
+      ]
+    },
+    {
+      "id": "cn-7e5ac37a",
+      "name": "乌鲁克恰提乡邮政所",
+      "province": "新疆维吾尔自治区",
+      "city": "克孜勒苏柯尔克孜自治州",
+      "county": "乌恰县",
+      "postcode": "845454",
+      "address": "新疆维吾尔自治区克孜勒苏柯尔克孜自治州乌恰县乌鲁克恰提乡政府旁",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-fc700583",
+      "name": "乌图布拉格邮政支局",
+      "province": "新疆维吾尔自治区",
+      "city": "博尔塔拉蒙古自治州",
+      "county": "博乐市",
+      "postcode": "833404",
+      "address": "新疆博乐市乌图布拉格镇丝路家苑1号楼门面2-4号门面",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-8f3ca8a0",
+      "name": "伊拉湖邮政支局",
+      "province": "新疆维吾尔自治区",
+      "city": "吐鲁番市",
+      "county": "托克逊县",
+      "postcode": "838103",
+      "address": "新疆维吾尔自治区吐鲁番市托克逊县依拉湖乡十字路口15米",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "cn-3bcd037a",
+      "name": "永丰渠邮政支局",
+      "province": "新疆维吾尔自治区",
+      "city": "乌鲁木齐市",
+      "county": "乌鲁木齐县",
+      "postcode": "830033",
+      "address": "新疆维吾尔自治区乌鲁木齐市乌鲁木齐县永丰镇亚心社区141号",
+      "status": "更名",
+      "since": "2026-11-20",
+      "note": "旧名称，现用名称见当地网点",
+      "history": [
+        {
+          "date": "2026-11-20",
+          "status": "更名",
+          "note": "参考库归档：名称变化"
+        }
+      ]
+    },
+    {
+      "id": "cn-e150df64",
+      "name": "玉龙广场邮政所",
+      "province": "新疆维吾尔自治区",
+      "city": "克拉玛依市",
+      "county": "乌尔禾区",
+      "postcode": "834014",
+      "address": "新疆维吾尔自治区克拉玛依市乌尔禾区乌尔禾镇查干草村石缘路玉龙广场66栋130号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "hk-93a9f195",
+      "name": "大埔邮政局",
+      "province": "香港特别行政区",
+      "city": "新界区",
+      "county": "",
+      "postcode": "",
+      "address": "大埔汀角路1号大埔政府合署地下",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "代号 TPO",
+      "history": []
+    },
+    {
+      "id": "hk-6a139121",
+      "name": "牛头角邮政局",
+      "province": "香港特别行政区",
+      "city": "九龙区",
+      "county": "",
+      "postcode": "",
+      "address": "牛头角安基苑安基商场地下13号",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "代号 NTK",
+      "history": []
+    },
+    {
+      "id": "hk-7de3d8a4",
+      "name": "上环邮政局",
+      "province": "香港特别行政区",
+      "city": "港岛区",
+      "county": "",
+      "postcode": "",
+      "address": "德辅道中322至324号西区电话机楼1楼",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "代号 SWN",
+      "history": []
+    },
+    {
+      "id": "hk-83ef0812",
+      "name": "石硖尾邮政局",
+      "province": "香港特别行政区",
+      "city": "九龙区",
+      "county": "",
+      "postcode": "",
+      "address": "石硖尾邨第19座地下132及134号 (请使用窝仔街入口)",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "代号 SKM",
+      "history": []
+    },
+    {
+      "id": "hk-ab5d72ad",
+      "name": "香港仔邮政局",
+      "province": "香港特别行政区",
+      "city": "港岛区",
+      "county": "",
+      "postcode": "",
+      "address": "香港仔大道171号金丰大厦地下",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "代号 ABD",
+      "history": []
+    },
+    {
+      "id": "hk-b0c56bc5",
+      "name": "元朗邮政局",
+      "province": "香港特别行政区",
+      "city": "新界区",
+      "county": "",
+      "postcode": "",
+      "address": "元朗大棠路23号合益广场一楼B111及B130铺",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "代号 YLG",
+      "history": []
+    },
+    {
+      "id": "mo-2e669001",
+      "name": "嘉模邮政分局 (前氹仔邮政分局)",
+      "province": "澳门特别行政区",
+      "city": "澳门",
+      "county": "",
+      "postcode": "",
+      "address": "氹仔嘉路士米耶马路邮电局大楼",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "mo-d4aa0576",
+      "name": "筷子基邮政分局",
+      "province": "澳门特别行政区",
+      "city": "澳门",
+      "county": "",
+      "postcode": "",
+      "address": "澳门沙梨头南街筷子基社屋快达楼地下A铺",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "mo-111267b8",
+      "name": "石排湾邮政分局",
+      "province": "澳门特别行政区",
+      "city": "澳门",
+      "county": "",
+      "postcode": "",
+      "address": "路环业兴一街业兴大厦X座1楼A座",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "mo-f3c2ffe2",
+      "name": "邮政交换中心 – 接待站",
+      "province": "澳门特别行政区",
+      "city": "澳门",
+      "county": "",
+      "postcode": "",
+      "address": "马交石炮台斜路",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "mo-3aa5b688",
+      "name": "邮政总局",
+      "province": "澳门特别行政区",
+      "city": "澳门",
+      "county": "",
+      "postcode": "",
+      "address": "澳门议事亭前地邮电局总部大楼",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "tw-fdf774f4",
+      "name": "湖口郵局",
+      "province": "台湾省",
+      "city": "",
+      "county": "",
+      "postcode": "303032",
+      "address": "新竹縣湖口鄉忠孝路26號",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "tw-47cd5048",
+      "name": "礁溪郵局",
+      "province": "台湾省",
+      "city": "",
+      "county": "",
+      "postcode": "262003",
+      "address": "宜蘭縣礁溪鄉礁溪路4段130號",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "tw-b5b57f01",
+      "name": "苗栗中苗郵局",
+      "province": "台湾省",
+      "city": "",
+      "county": "",
+      "postcode": "360009",
+      "address": "苗栗縣苗栗市中正路532號",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "tw-cf82ae14",
+      "name": "仁愛廬山郵政代辦所",
+      "province": "台湾省",
+      "city": "",
+      "county": "",
+      "postcode": "546023",
+      "address": "仁愛鄉精英村富貴路1-2號",
+      "status": "代办所",
+      "since": "2026-10-18",
+      "note": "管辖：南投郵局",
+      "history": []
+    },
+    {
+      "id": "tw-aef13065",
+      "name": "臺北北門郵局",
+      "province": "台湾省",
+      "city": "",
+      "county": "",
+      "postcode": "100003",
+      "address": "臺北市中正區忠孝西路一段120號1樓",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    },
+    {
+      "id": "tw-723672f7",
+      "name": "臺北第5郵政代辦所",
+      "province": "台湾省",
+      "city": "",
+      "county": "",
+      "postcode": "100009",
+      "address": "市民大道1段100號地下街輕食區023號店舖",
+      "status": "代办所",
+      "since": "2026-10-18",
+      "note": "管辖：臺北郵局",
+      "history": []
+    },
+    {
+      "id": "tw-15fe71ed",
+      "name": "臺中黎明郵局",
+      "province": "台湾省",
+      "city": "",
+      "county": "",
+      "postcode": "408747",
+      "address": "臺中市南屯區大業路609號",
+      "status": "营业",
+      "since": "2026-10-18",
+      "note": "",
+      "history": []
+    }
+  ]
+}

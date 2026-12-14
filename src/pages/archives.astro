@@ -1,0 +1,62 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import { fmtDate, publishedPosts } from '../lib/post';
+import { stampNo } from '../lib/site';
+
+const posts = await publishedPosts();
+const base = import.meta.env.BASE_URL;
+
+const byYear = new Map<string, typeof posts>();
+for (const post of posts) {
+  const year = post.data.date ? String(new Date(post.data.date).getFullYear()) : '未定';
+  if (!byYear.has(year)) byYear.set(year, []);
+  byYear.get(year)!.push(post);
+}
+const years = [...byYear.entries()].sort((a, b) => (a[0] < b[0] ? 1 : -1));
+---
+
+<Base title="邮票档案" description="按年份排列的邮票发行记录：志号、发行日期与标签。">
+  <PageHero
+    kicker="Archive · 邮票档案"
+    title="邮票发行记录"
+    lede="按年份倒序列出全部发行记录。点开一条看背景、图稿和实寄情况。志号用发行公告的写法，没有公告的条目用文件名。"
+    mark="ARCHIVE"
+  >
+    <span slot="meta">{posts.length} 篇记录</span>
+    <span slot="meta">{years.length} 个年份</span>
+    <span slot="meta">最早 {years.length ? years[years.length - 1][0] : '—'}</span>
+  </PageHero>
+
+  <div class="container">
+    {posts.length === 0 && (
+      <div class="empty">
+        <strong>还没有记录</strong>
+        去 <a href={`${base}studio`}>写作台</a> 写第一篇。
+      </div>
+    )}
+
+    {years.map(([year, list]) => (
+      <section class="year-block">
+        <div class="year-head">
+          <h2>{year}</h2>
+          <span>{list.length} 条</span>
+        </div>
+        <ul class="archive-list">
+          {list.map((post) => (
+            <li>
+              <a href={`${base}post/${post.id}/`}>
+                <time datetime={post.data.date?.toISOString()}>{fmtDate(post.data.date)}</time>
+                <span class="title">
+                  {stampNo(post) && <span class="mono muted" style="margin-right: 10px">{stampNo(post)}</span>}
+                  {post.data.title}
+                </span>
+                <span class="tags">{(post.data.tags ?? []).slice(0, 2).join(' · ')}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</Base>
