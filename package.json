@@ -4,6 +4,10 @@
   "version": "1.0.0",
   "private": true,
   "description": "Φάντασος Philately - 集邮博客 (Astro 重构版)",
+  "packageManager": "pnpm@12.6.0",
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
