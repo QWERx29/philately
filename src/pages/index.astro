@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import StampCard from '../components/StampCard.astro';
 import { site } from '../lib/site';
-import { excerpt, fmtDate, publishedPosts } from '../lib/post';
+import { coverHref, excerpt, fmtDate, publishedPosts } from '../lib/post';
 import { summarize, type OfficeData } from '../lib/offices';
 import { KIND_META, KIND_ORDER } from '../lib/office-status';
 import { allReports, changeLine } from '../lib/reports';
@@ -220,7 +220,7 @@ const ports = [
         <div class="gallery-grid">
           {covers.map((post) => (
             <a class="gallery-item" href={`${import.meta.env.BASE_URL}gallery`} style="aspect-ratio: 1/1">
-              <img src={post.data.cover} alt={post.data.title} loading="lazy" />
+              <img src={coverHref(post.data.cover)} alt={post.data.title} loading="lazy" />
               <span class="gallery-item__cap">
                 <strong>{post.data.title}</strong>
                 <span>{fmtDate(post.data.date)}</span>
