@@ -5,7 +5,7 @@ import { rehypeBase } from './src/plugins/rehype-base.mjs';
 // 站点根地址与子路径。
 // 部署在 https://qwerx29.github.io/philately/ 这样的项目页时，base 必须是 '/philately'；
 // 换成独立域名或用户页（根路径）时把 base 改成 '/'。
-const base = '/philately';
+const base = '/philately/';
 
 export default defineConfig({
   site: 'https://qwerx29.github.io',

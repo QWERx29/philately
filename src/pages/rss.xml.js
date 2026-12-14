@@ -10,12 +10,12 @@ export async function GET(context) {
   return rss({
     title: site.title,
     description: site.desc,
-    site: context.site,
+    site: new URL(import.meta.env.BASE_URL, context.site),
     items: posts.map((post) => ({
       title: post.data.title,
       description: post.data.abstracts || post.data.title,
       pubDate: post.data.date,
-      link: `/post/${post.id}/`,
+      link: `${import.meta.env.BASE_URL}post/${post.id}/`,
       categories: post.data.tags ?? [],
     })),
   });
