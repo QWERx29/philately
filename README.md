@@ -44,7 +44,11 @@ public/              图片、favicon 等原样拷贝的静态资源
 
 ## 部署
 
-`astro.config.mjs` 里 `site` 指向 `https://qwerx29.github.io`，按根域名部署。构建产物 `dist/` 可以直接丢到任意静态托管；要发到 GitHub Pages 的话，把 `dist/` 推到一个开启 Pages 的仓库即可。
+站点发布在 GitHub Pages 项目页：<https://qwerx29.github.io/philately/>。
+
+`astro.config.mjs` 里 `site` 是 `https://qwerx29.github.io`，`base` 是 `/philately/`。推到 `main` 之后 `.github/workflows/deploy.yml` 自动 `pnpm build` 并把 `dist/` 发到 Pages，不用手动传产物。
+
+要换到根域名（`https://qwerx29.github.io/`）或自有域名，把 `base` 改成 `'/'` 即可；正文里的绝对图片地址由 `src/plugins/rehype-base.mjs` 在构建时补前缀，不需要改文章。
 
 ## 许可
 
